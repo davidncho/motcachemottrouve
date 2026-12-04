@@ -1,0 +1,153 @@
+accord:Plusieurs notes jouées ensemble ; d'… quand on est du même avis.
+accordéon:Instrument du bal musette qu'on étire et qu'on serre ; une jupe peut être plissée comme moi.
+acrobate:Je fais des sauts périlleux sous le chapiteau.
+affiche:Je placarde le spectacle sur les murs ; être à la mienne, c'est se jouer encore.
+alexandrin:Vers de douze syllabes de la tragédie classique.
+aquarelle:Peinture légère à l'eau, aux couleurs transparentes.
+archet:Baguette de crins qu'on frotte sur les cordes.
+architecture:Art de concevoir les bâtiments.
+artiste:Créateur ; on applaudit sa sortie de scène.
+atelier:Lieu de travail du peintre ou de l'artisan.
+audition:Épreuve où l'on chante devant un jury ; aussi le sens de l'ouïe.
+auteur:Celui qui écrit l'œuvre et touche des droits.
+autoportrait:Le peintre se représente lui-même ; Van Gogh m'a fait à l'oreille bandée.
+balafon:Xylophone africain aux calebasses résonnantes.
+ballet:Spectacle de danse classique ; aussi un va-et-vient incessant.
+banjo:Instrument à cordes et à peau du bluegrass américain.
+batterie:Ensemble de tambours et cymbales ; je recharge aussi les appareils.
+bédé:Petits cases et bulles, on m'appelle neuvième art.
+bibliothèque:Lieu silencieux où l'on emprunte des livres.
+billet:Je donne accès au spectacle ; doux, je suis une lettre d'amour.
+calligraphie:Art de la belle écriture à l'encre.
+cantatrice:Chanteuse lyrique d'opéra ; une pièce d'Ionesco la dit chauve.
+caricature:Portrait qui exagère les traits pour faire rire.
+castagnettes:Petites coquilles de bois qui claquent au flamenco.
+chanson:Paroles et musique ; c'est toujours la même…
+chapitre:Division d'un livre ; avoir voix au…, c'est pouvoir s'exprimer.
+chef:D'orchestre, je tiens la baguette ; d'œuvre, je suis la perfection.
+chorale:Groupe qui chante ensemble.
+cinéma:Septième art ; faire son…, c'est en faire trop.
+cirque:Chapiteau de clowns et d'acrobates ; quel… ! pour un désordre.
+clarinette:Instrument à anche en bois noir du jazz et du klezmer.
+collage:Art de coller des morceaux de papier ; vie commune sans mariage.
+comédie:Pièce drôle ; jouer la…, c'est faire semblant.
+comédien:Je joue sur scène ; un menteur aussi.
+concert:Les musiciens jouent devant le public ; de louanges.
+conte:Il était une fois… ; de fées.
+contrebasse:Gros violon qu'on joue debout, dans le jazz.
+cornemuse:Instrument écossais à sac et à bourdons.
+costume:Vêtement de scène ; trois-pièces aussi.
+couplet:Strophe d'une chanson entre deux refrains.
+croquis:Dessin rapide à main levée.
+cymbale:Disque de cuivre qu'on frappe pour un fracas.
+danse:Mouvement en musique ; entrer dans la mienne, c'est s'engager.
+décor:Toile de fond de la scène ; changer de…
+dénouement:Fin d'une intrigue.
+dessin:Image tracée au crayon ; animé, je bouge.
+djembé:Tambour africain en forme de calice qu'on frappe à mains nues.
+documentaire:Film qui montre la réalité, sans fiction.
+entracte:Pause entre deux actes.
+esquisse:Ébauche d'un tableau ; d'un sourire, je suis à peine visible.
+estampe:Image imprimée d'une gravure ; japonaise, j'ai inspiré les impressionnistes.
+exposition:Présentation d'œuvres au public ; au soleil aussi.
+fable:Courte histoire à morale ; La Fontaine en a écrit.
+fanfare:Orchestre de cuivres qui défile ; arriver en…, c'est bruyamment.
+festival:Fête de films ou de musique ; Cannes en est un.
+figurant:Je passe à l'arrière-plan sans dialogue.
+film:Œuvre de cinéma ; plastique transparent aussi.
+flûte:Instrument à vent ; à champagne, je suis un verre.
+fresque:Peinture murale sur enduit frais ; grand récit aussi.
+funambule:Je marche sur un fil tendu au-dessus du vide.
+galerie:Lieu où l'on expose et vend des tableaux.
+graffiti:Inscription bombée sur les murs de la ville.
+gravure:Image creusée dans le métal ou le bois.
+guitare:Instrument à six cordes ; de feu, je suis une figure de rock.
+haïku:Petit poème japonais de trois vers.
+harmonica:Petit instrument à souffle de poche.
+harmonie:Accord des sons ; bonne entente aussi.
+harpe:Instrument à cordes pincées des anges.
+hautbois:Instrument à anche double au son nasillard.
+illustration:Image qui accompagne un texte.
+improvisation:Jeu ou musique inventés sur le moment.
+intrigue:Suite d'événements d'une histoire ; manigance aussi.
+légende:Récit merveilleux ; texte sous la photo aussi.
+lithographie:Impression à partir d'une pierre gravée.
+luth:Instrument à cordes de la Renaissance au dos bombé.
+mandoline:Petit instrument napolitain ; je coupe aussi les légumes.
+marimba:Grand xylophone à lames de bois.
+mélodie:Suite de notes chantantes.
+métronome:Je bats la mesure avec mon balancier.
+metteur:En scène, je dirige les comédiens.
+mime:Artiste muet qui s'exprime par gestes.
+miniature:Petite peinture fine ; en…, c'est en tout petit.
+monologue:Discours d'un seul personnage.
+mosaïque:Image faite de petits morceaux de pierre ou de verre.
+musée:Lieu des collections ; le Louvre en est un.
+musique:Elle adoucit les mœurs, dit-on.
+mythe:Récit fondateur ; aussi une croyance fausse.
+nocturne:Morceau rêveur de Chopin ; ouvert la nuit aussi.
+note:Do, ré, mi ; à l'école, je juge aussi.
+nouvelle:Court récit ; bonne ou mauvaise, je circule aussi.
+opéra:Drame chanté ; Garnier en a construit un à Paris.
+orchestre:Ensemble de musiciens ; fosse aussi.
+orgue:Instrument des églises aux grands tuyaux ; de Barbarie.
+ovation:Applaudissements enthousiastes, debout.
+pantomime:Spectacle sans paroles, tout en gestes.
+partition:Feuille de notes du musicien ; partage d'un pays aussi.
+pastel:Craie colorée aux tons doux.
+paysage:Tableau de campagne ou de nature.
+peinture:Art des couleurs sur toile ; ne pas pouvoir voir quelqu'un en…
+percussion:Instruments qu'on frappe.
+personnage:Rôle d'une histoire ; un drôle de…
+photographie:Image capturée par un appareil.
+piano:Instrument à clavier ; doucement, en musique.
+pièce:De théâtre, je me joue ; de monnaie, je tinte.
+pinceau:Outil du peintre ; s'emmêler les miens, c'est s'embrouiller.
+playback:Chanter sur une bande enregistrée.
+pochoir:Plaque découpée pour peindre des motifs.
+poème:Texte en vers ; tout un…, c'est compliqué.
+poésie:Art des vers et des rimes.
+polar:Roman policier, souvent noir.
+portrait:Image d'une personne ; tout le… de son père.
+projecteur:Je diffuse le film sur l'écran ; sous les miens, on est célèbre.
+refrain:Partie répétée d'une chanson.
+répétition:Entraînement avant la première ; redite aussi.
+rideau:Il se lève au début du spectacle.
+rime:Retour du même son en fin de vers ; sans… ni raison.
+roman:Long récit de fiction ; c'est tout un…
+rythme:Cadence de la musique.
+saxophone:Instrument à vent en cuivre inventé par un Belge.
+scène:Lieu où jouent les acteurs ; faire une…, c'est se disputer.
+sculpteur:Je taille le marbre ou modèle l'argile ; Rodin en était un.
+sculpture:Œuvre en trois dimensions ; Le Penseur en est une.
+solfège:Apprentissage de la lecture musicale.
+soliste:Musicien qui joue seul devant l'orchestre.
+sonate:Œuvre pour un ou deux instruments, au clair de lune pour Beethoven.
+sonnet:Poème de quatorze vers.
+spectacle:Représentation devant un public ; se donner en…
+statue:Sculpture en pied ; de sel, je suis pétrifiée.
+strophe:Groupe de vers d'un poème.
+studio:Lieu d'enregistrement ; petit appartement aussi.
+symphonie:Grande œuvre pour orchestre ; la neuvième de Beethoven.
+synthétiseur:Clavier électronique aux sons variés.
+tableau:Œuvre peinte ; noir à l'école.
+tambour:Je bats la mesure ; sans… ni trompette, c'est discrètement.
+tambourin:Petit instrument à peau de Provence qu'on frappe d'une baguette en jouant du galoubet.
+ténor:Voix d'homme la plus aiguë ; vedette d'un domaine aussi.
+théâtre:Lieu de la comédie ; coup de…, c'est un rebondissement.
+toile:Support du peintre ; d'araignée aussi.
+tragédie:Pièce qui finit mal ; Racine en a écrit.
+trapéziste:Je vole d'une barre à l'autre sous le chapiteau.
+triangle:Petit instrument de percussion en métal ; amoureux aussi.
+trombone:Instrument à coulisse ; agrafe de bureau aussi.
+trompette:Instrument de cuivre ; nez en…, c'est retroussé.
+tuba:Gros cuivre grave ; aussi tube de plongée.
+ukulélé:Petite guitare hawaïenne à quatre cordes.
+ventriloque:Je parle sans bouger les lèvres avec ma marionnette.
+vernissage:Inauguration d'une exposition.
+violon:Instrument à cordes ; d'Ingres, c'est un passe-temps.
+violoncelle:Gros instrument à cordes qu'on joue assis, entre les genoux ; Rostropovitch en était le maître.
+violoniste:Musicien de l'archet et des quatre cordes.
+virtuose:Musicien d'une habileté exceptionnelle.
+vitrail:Fenêtre colorée des cathédrales.
+xylophone:Instrument à lames frappées avec des baguettes.

@@ -1,0 +1,308 @@
+accident:Imprévu fâcheux de la route ou de parcours ; on dit que je n'arrive pas qu'aux autres.
+accolade:Embrassade chaleureuse ; je suis aussi le signe qui regroupe des lignes.
+accueil:Premier guichet d'un bâtiment, ou manière de recevoir ses hôtes.
+achat:Ce que l'on rapporte du magasin après avoir payé.
+adresse:Je dis où tu habites ; je suis aussi l'habileté du jongleur.
+agenda:Je retiens tes rendez-vous ; caché, je suis un plan secret.
+alerte:Je préviens du danger ; je suis aussi vif et leste.
+alimentation:Ce que l'on mange ; je suis aussi le courant qui fait marcher l'appareil.
+allocation:Aide versée chaque mois par la caisse.
+amitié:Les petits cadeaux l'entretiennent, dit-on.
+anecdote:Petite histoire piquante racontée à table.
+anniversaire:On souffle autant de bougies que d'années.
+août:Mois des vacances et de la Saint-Louis ; on prononce souvent mon nom en une seule voyelle.
+apéro:Moment convivial du soir, olives et cacahuètes.
+appartement:Logement dans un immeuble.
+apprentissage:C'est en forgeant qu'on devient forgeron.
+argent:Il ne fait pas le bonheur, mais il y contribue.
+ascenseur:Je monte et je descends ; renvoyer le mien, c'est rendre la pareille.
+aspiration:Désir profond, ou souffle qu'on inspire.
+attente:Salle où l'on patiente chez le médecin.
+avril:Ne te découvre pas d'un fil pendant ce mois.
+baignade:Plongeon en mer ou à la rivière ; parfois interdite.
+balcon:Petite terrasse suspendue ; au théâtre, je suis une galerie.
+banque:Je garde ton argent ; au jeu, je distribue les billets.
+bavard:Celui qui parle sans arrêt, comme une pie.
+bavardage:Discussions futiles en classe qui valent une punition.
+bébé:Je pleure, je dors et je bois au biberon.
+bénévole:Je travaille gratuitement par générosité.
+bêtise:Sottise d'enfant ; de Cambrai, je suis un bonbon.
+billetterie:Endroit où l'on achète ses places de spectacle.
+blague:Histoire drôle ; à tabac, je suis une petite poche.
+bonheur:Il est dans le pré, dit la chanson ; état de joie.
+bonjour:Premier mot qu'on dit en arrivant.
+boulot:Mot familier pour le travail ; métro, …, dodo.
+bricolage:Travaux manuels du dimanche avec une perceuse.
+brunch:Repas tardif du dimanche, mi-petit-déjeuner mi-déjeuner.
+budget:Prévision des recettes et des dépenses.
+cabinet:Bureau du médecin ou de l'avocat ; de toilette aussi.
+caddie:Chariot du supermarché ; au golf, je porte les clubs.
+cadeau:Présent emballé ; ce n'est pas un… quand c'est difficile.
+câlin:Tendresse, étreinte douce.
+camarade:Compagnon d'école ou de lutte.
+canicule:Vague de chaleur de l'été.
+cantine:Restaurant de l'école.
+caprice:Colère d'enfant gâté ; je suis aussi un amour passager.
+carnet:Petit cahier ; de notes, je fais peur aux élèves.
+carte:Je montre le chemin ; de crédit, je paie ; à jouer, je bats.
+cave:Je garde le vin au sous-sol.
+cérémonie:Fête solennelle ; faire des…, c'est en faire trop.
+chagrin:Peine profonde ; d'amour, il dure toute la vie, dit la chanson.
+chambre:Pièce où l'on dort ; à air, je suis dans le pneu.
+chantier:Lieu de travaux ; quel… ! s'exclame-t-on devant le désordre.
+chauffage:Je réchauffe la maison l'hiver.
+cheminée:J'ai un âtre et un conduit ; le père Noël y descend.
+chômage:Période sans emploi.
+cité:Grande ville ; universitaire, je loge les étudiants.
+citoyen:Membre de la nation qui vote.
+classe:Groupe d'élèves ; avoir de la…, c'est être élégant.
+client:Il est roi, dit-on dans le commerce.
+coiffure:Façon d'arranger les cheveux.
+colère:Mauvaise conseillère ; on la pique, rouge de rage.
+colis:Paquet envoyé par la poste.
+collège:Établissement entre l'école et le lycée.
+collègue:Celui qui travaille avec moi.
+coloc:Celui qui partage l'appartement et le loyer.
+commande:Ce que l'on demande au serveur ; être aux…, c'est diriger.
+commerce:Achat et vente ; être d'un… agréable.
+compliment:Parole flatteuse.
+concierge:Gardien de l'immeuble, informé de tout.
+confiance:Elle n'exclut pas le contrôle ; sentiment de sécurité.
+confort:Bien-être matériel, canapé moelleux.
+congé:Jour sans travail ; prendre le mien, c'est partir.
+conseil:Avis donné ; municipal, je réunis les élus.
+conversation:Échange de paroles ; avoir de la…, c'est savoir parler.
+copain:Ami de cœur ou de classe.
+copropriété:Immeuble partagé entre plusieurs propriétaires et leur syndic.
+corvée:Tâche pénible et ingrate.
+couloir:Passage entre les pièces ; de bus, je suis réservé.
+cour:De récréation ou de justice ; faire la mienne, c'est séduire.
+courage:Il ne faut pas le perdre ; bravoure.
+courrier:Lettres reçues dans la boîte.
+cousin:Enfant de l'oncle ou de la tante ; je suis aussi un moustique.
+coutume:Habitude ancienne d'un peuple ; une fois n'est pas…
+crèche:Garderie des tout-petits, ou scène de Noël avec l'âne et le bœuf.
+cuisine:Pièce où l'on prépare les repas ; on me fait aussi subir un interrogatoire.
+curiosité:Vilain défaut, dit-on ; envie de savoir.
+décembre:Dernier mois de l'année, celui de Noël.
+découverte:Trouvaille de l'explorateur.
+démarche:Façon de marcher, ou formalité administrative.
+déménagement:Cartons, camion et nouvelle adresse.
+dépense:Argent qui sort du porte-monnaie.
+désordre:Fouillis, pagaille dans la chambre.
+dictée:Exercice où l'on écrit ce que lit le maître ; Pivot l'a rendue célèbre.
+dimanche:Jour du repos et du rôti en famille.
+diplôme:Parchemin qui récompense des études.
+discussion:Débat, échange d'idées.
+dispute:Querelle, prise de bec.
+distraction:Loisir, ou manque d'attention.
+domicile:Lieu où l'on habite officiellement.
+douane:Contrôle à la frontière : rien à déclarer ?
+douche:Pluie de la salle de bains ; froide, je suis une déception.
+école:Lieu où l'on apprend à lire ; faire… buissonnière.
+écolier:Enfant qui va à l'école primaire avec son cartable.
+économie:Gestion des richesses ; faire des…, c'est épargner.
+électricité:Courant qui fait briller les lampes ; il y en a dans l'air quand on se dispute.
+élève:Celui qui apprend ; l'… dépasse parfois le maître.
+embauche:Recrutement pour un emploi.
+emménagement:Installation dans un nouveau logement.
+émotion:Sentiment vif ; ne fais pas trop de…
+emploi:Travail ; du temps, je suis le planning.
+enfance:Âge tendre des premières années.
+ennui:Je naquis un jour de l'uniformité ; soucis aussi.
+entretien:D'embauche ou de la maison.
+épargne:Argent mis de côté.
+escalier:J'ai des marches ; l'esprit de… vient trop tard.
+espoir:Il fait vivre, dit-on.
+étage:Niveau d'un immeuble.
+étudiant:J'assiste aux cours à l'université.
+examen:Épreuve pour obtenir un diplôme ; médical aussi.
+excuse:On la présente quand on a tort.
+facture:Note à payer ; je suis aussi la façon dont c'est fait.
+famille:On ne la choisit pas ; parents et enfants.
+fatigue:Je donne envie de dormir.
+fête:Elle bat son plein ; faire la mienne, c'est s'amuser.
+février:Mois le plus court de l'année.
+fiançailles:Promesse avant le mariage, bague au doigt.
+fierté:Satisfaction d'avoir réussi ; orgueil.
+file:D'attente, je m'allonge au guichet.
+formulaire:Papier administratif à remplir.
+fourrière:Lieu où l'on emmène les voitures mal garées.
+franchise:Sincérité ; somme qui reste à ta charge chez l'assureur.
+fraternité:Troisième mot de la devise républicaine.
+garage:Abri de la voiture ; atelier du mécanicien.
+garderie:Lieu où l'on surveille les enfants après la classe.
+gardiennage:Surveillance d'un lieu.
+gentillesse:Qualité de celui qui est aimable.
+gratitude:Reconnaissance d'un bienfait.
+grenier:Pièce sous le toit pleine de vieilleries.
+guichet:Comptoir derrière lequel on sert le public.
+habitant:Celui qui vit quelque part.
+habitude:Seconde nature, dit-on.
+hasard:Il fait bien les choses ; il ne se contrôle pas.
+heure:Soixante minutes ; être à la mienne, c'est être ponctuel.
+honte:Sentiment qui fait rougir.
+hôpital:Je soigne les malades ; c'est… qui se moque de la charité.
+horaire:Tableau des heures de départ.
+hôtel:Je loge les voyageurs ; de ville, je suis la mairie.
+humour:Art de faire rire.
+hygiène:Propreté du corps et des lieux.
+imagination:Faculté d'inventer ; la folle du logis.
+immeuble:Grand bâtiment à étages.
+impôt:Contribution versée à l'État.
+incendie:Feu qui détruit tout.
+inquiétude:Souci, angoisse.
+inscription:Action de s'enregistrer ; aussi gravure sur la pierre.
+invitation:Carton pour une fête.
+jalousie:Monstre aux yeux verts ; je suis aussi un store à lamelles.
+janvier:Premier mois de l'année.
+jardinage:Culture des fleurs et des légumes du dimanche.
+jardinet:Petit coin de verdure devant la maison.
+jeudi:Jour de la semaine dédié à Jupiter.
+jeunesse:Il faut que… se passe.
+joie:Bonheur vif ; pleurer de…
+journal:Je te donne les nouvelles du jour ; intime, je recueille tes secrets.
+juillet:Mois de la fête nationale.
+juin:Mois des examens et du solstice.
+jumeau:Né le même jour que son frère.
+kermesse:Fête de l'école avec stands et jeux.
+lavabo:Je suis dans la salle de bains pour se laver les mains.
+leçon:Ce qu'on apprend ; donner une…, c'est corriger.
+lendemain:Jour suivant ; sans… est éphémère.
+lettre:Je suis dans l'alphabet ou dans l'enveloppe.
+librairie:Boutique où l'on vend des livres.
+location:Logement pris à loyer.
+logement:Toit où l'on vit.
+loisir:Temps libre pour soi.
+lotissement:Ensemble de maisons identiques.
+loyer:Somme payée chaque mois au propriétaire.
+lunch:Déjeuner léger à l'anglaise.
+lundi:Premier jour de la semaine de travail, souvent mal aimé.
+lycée:Établissement où l'on prépare le baccalauréat.
+magasin:Boutique ; on y fait les courses.
+mairie:Bâtiment où siège le conseil municipal.
+maison:Je suis la demeure ; être de la mienne, c'est être un habitué.
+maquillage:Fard, rouge et poudre sur le visage.
+marché:Je réunis les étals des producteurs ; par-dessus le…, c'est en plus.
+mardi:Jour de Mars ; gras, je suis carnaval.
+mariage:Union de deux époux devant le maire.
+mariée:Elle est trop belle, dit-on ; en blanc le jour J.
+marmaille:Troupe bruyante d'enfants.
+marraine:Elle tient l'enfant sur les fonts baptismaux.
+mars:Mois du printemps et du dieu de la guerre ; je suis aussi une planète rouge.
+matin:Début du jour ; l'avenir appartient à ceux qui se lèvent tôt.
+ménage:Nettoyage de la maison ; couple aussi.
+mensonge:Il a les jambes courtes, dit-on.
+merci:Mot de remerciement ; sans…, c'est impitoyable.
+message:Ce que l'on transmet ; reçu cinq sur cinq.
+mercredi:Jour sans école pour beaucoup d'enfants.
+minuit:Heure où le carrosse redevient citrouille.
+minute:Soixante secondes ; papillon, je presse.
+mobilier:Ensemble des meubles.
+monnaie:Petites pièces qu'on rend ; rendre la mienne de sa pièce.
+naissance:Venue au monde ; donner… à une idée.
+nettoyage:Grand ménage de printemps.
+neveu:Fils du frère ou de la sœur.
+nièce:Fille du frère ou de la sœur.
+nostalgie:Regret mélancolique du passé.
+nounou:Personne qui garde les enfants.
+novembre:Mois de la Toussaint et de l'Armistice.
+nuit:Elle porte conseil ; tous les chats y sont gris.
+octobre:Mois des feuilles mortes et de la fête de la bière à Munich.
+oncle:Frère du père ou de la mère ; d'Amérique, je laisse un héritage.
+ordonnance:Papier du médecin pour la pharmacie.
+paiement:Règlement d'une somme due.
+panne:Arrêt de la machine ; d'oreiller, je fais rater le réveil.
+papa:Souvent le premier mot de bébé ; je raconte l'histoire du soir et je borde le lit.
+paresse:Mère de tous les vices, dit-on.
+parrain:Il tient l'enfant au baptême ; dans la mafia, je suis le chef.
+patience:Mère de toutes les vertus ; je suis aussi un jeu de cartes.
+patron:Chef d'entreprise ; je suis aussi le modèle du couturier.
+pause:Moment de repos ; café, je réunis les collègues.
+pelouse:Gazon tondu du jardin.
+permanence:Service assuré en continu ; d'un élu aussi.
+peur:Elle donne des ailes ; avoir… de son ombre.
+pharmacie:Croix verte où l'on achète les médicaments.
+piscine:Bassin où l'on nage.
+plaisir:Faire… à quelqu'un ; joie agréable.
+politesse:Bonnes manières ; brûler la mienne, c'est partir sans prévenir.
+portail:Grande porte du jardin ; aussi page d'accueil d'un site.
+poste:J'achemine le courrier ; je suis aussi une fonction.
+pourboire:Petite somme laissée au serveur.
+préfecture:Bâtiment où l'on fait ses papiers officiels.
+promenade:Petite marche pour le plaisir.
+promesse:Chose due, dit-on ; engagement.
+quartier:Partie de la ville ; libre, on sort.
+quincaillerie:Boutique de clous, vis et outils.
+quotidien:Ce qui revient chaque jour ; journal du matin aussi.
+rancune:Je garde le souvenir d'une offense.
+rangement:Mettre de l'ordre dans la chambre.
+réception:Accueil de l'hôtel ; grande fête aussi.
+récréation:Pause dans la cour de l'école.
+remboursement:Argent rendu.
+rentrée:Retour à l'école en septembre.
+repas:Déjeuner ou dîner ; partager le mien.
+repassage:Corvée du fer chaud et de la planche.
+résidence:Domicile ; secondaire, je suis la maison de vacances.
+respect:Considération ; tenir en…, c'est tenir à distance.
+restaurant:On y mange sans faire la vaisselle.
+retard:Arriver après l'heure.
+retraite:Fin de carrière ; battre en…, c'est reculer.
+réunion:Assemblée du bureau qui aurait pu être un mail.
+rêve:Je visite la nuit ; je suis un idéal.
+réveillon:Dîner de la nuit de Noël ou du Nouvel An.
+rire:Il est le propre de l'homme, dit Rabelais.
+routine:Habitudes répétées chaque jour.
+salaire:Paye du mois.
+salle:À manger ou de bains ; grande pièce.
+salon:Pièce où l'on reçoit ; de thé ou de coiffure aussi.
+samedi:Jour du marché et des courses.
+santé:À la tienne ! je suis ce qu'on souhaite en trinquant.
+seconde:Soixantième de minute ; elle suit la première.
+secours:On crie au… ; trousse de premiers soins.
+secret:De Polichinelle, je suis connu de tous.
+semaine:Sept jours.
+septembre:Mois de la rentrée des classes.
+serrurerie:Atelier de celui qui fabrique et ouvre les verrous.
+shampoing:Je lave les cheveux en moussant.
+sieste:Petit somme après le déjeuner.
+silence:Il est d'or quand la parole est d'argent.
+soin:Attention portée ; aux petits… pour quelqu'un.
+soirée:Fin de journée ou fête du samedi.
+solitude:État de celui qui est seul.
+sommeil:Je viens la nuit ; le marchand de sable me prépare.
+sonnerie:Signal du téléphone ou de l'école.
+sortie:Porte pour partir ; une escapade aussi.
+souci:Inquiétude ; je suis aussi une fleur orange.
+sourire:Il éclaire le visage ; de la Joconde, il est mystérieux.
+souvenir:Mémoire d'un moment, ou bibelot rapporté de voyage.
+stationnement:Place pour garer sa voiture.
+supérette:Petit magasin de quartier en libre-service.
+supermarché:Grande surface aux chariots et caisses.
+surprise:Fête… organisée en secret.
+tabac:Bureau où l'on achète timbres et journaux ; faire un…, c'est triompher.
+tâche:Travail à accomplir ; ma sœur sans accent circonflexe, elle, salit.
+tante:Sœur du père ou de la mère.
+taxe:Impôt sur un produit ; d'habitation.
+téléphérique:Cabine suspendue qui monte en montagne.
+tendresse:Douceur affectueuse.
+terrasse:Lieu où l'on boit un verre au soleil.
+timidité:Réserve qui fait rougir.
+touriste:Visiteur avec un appareil photo et un plan.
+trajet:Chemin parcouru entre deux points.
+tranquillité:Calme, paix de l'esprit.
+travail:Il éloigne de nous trois grands maux, selon Voltaire.
+tristesse:Mélancolie, chagrin.
+trousseau:De clés, je tinte ; de mariée, je suis le linge.
+université:Établissement d'enseignement supérieur.
+urgence:Service hospitalier ouvert jour et nuit.
+vendredi:Compagnon de Robinson ; jour avant le week-end.
+vérité:Toute… n'est pas bonne à dire.
+vestiaire:Lieu où l'on dépose son manteau ou se change pour le sport.
+vêtement:Habit qu'on porte.
+vidange:Changement de l'huile de la voiture.
+vieillesse:Dernier âge de la vie.
+ville:Agglomération ; la… Lumière, c'est Paris.
+visite:Venue chez quelqu'un ; de courtoisie.
+voisin:Celui qui habite à côté.
+voisinage:Ensemble des gens qui habitent près de chez moi.

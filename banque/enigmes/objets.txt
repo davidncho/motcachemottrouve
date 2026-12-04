@@ -1,0 +1,332 @@
+accoudoir:Sur le fauteuil, je soutiens ton bras pendant que tu lis.
+aérosol:Je projette un fin brouillard quand on appuie sur ma tête.
+agrafe:Petit pont de métal qui réunit les feuilles d'un dossier.
+agrafeuse:Je croque le papier et je laisse derrière moi de petits ponts de métal.
+aiguille:J'ai un œil mais je ne vois rien ; on me cherche dans une botte de foin.
+aimant:J'attire le fer, et mon nom ressemble à celui d'un amoureux.
+alarme:Je hurle quand un voleur entre ; tirer la mienne, c'est prévenir du danger.
+allumette:Petite tige de bois qui s'enflamme quand on la frotte.
+ampoule:J'éclaire la pièce, ou je pousse au pied après une longue marche.
+anneau:Cercle de métal ; un seul pour les gouverner tous.
+anorak:Veste à capuche qui protège du vent et de la pluie.
+applique:Lampe fixée au mur.
+ardoise:Tableau de l'écolier, ou tuile grise ; j'en ai une au café quand je dois de l'argent.
+armoire:Grand meuble de rangement ; une normande sert aussi à décrire un costaud.
+arrosoir:Je donne à boire aux fleurs par ma pomme percée.
+aspirateur:J'avale la poussière en ronronnant.
+attache:Petit lien qui retient ; avoir des… avec un lieu, c'est y tenir.
+babiole:Petit objet sans valeur, bricole.
+badge:Je pends à ton cou et j'ouvre les portes du bureau.
+bague:Je fais le tour du doigt ; on me passe pour se fiancer.
+bahut:Vieux buffet rustique ; c'est aussi le lycée en argot.
+baignoire:Je me remplis d'eau pour qu'on s'y prélasse ; au théâtre, je suis une loge.
+baladeur:Je jouais la musique dans les oreilles en se promenant.
+balai:Il fait le ménage ; une sorcière le chevauche.
+balance:Je pèse ; je suis aussi un signe du zodiaque et un mouchard.
+balançoire:Je fais aller et venir les enfants dans le jardin.
+ballon:Rond, on me tape du pied ; gonflé à l'hélium, je m'envole.
+banc:Siège long des jardins publics ; de poissons, je nage en groupe.
+banquette:Siège allongé et rembourré du train ou du café.
+barrette:Petite pince qui retient les cheveux.
+basket:Chaussure de sport ; être bien dans les siennes, c'est être à l'aise.
+bassine:Grand récipient rond pour laver.
+bavoir:Je protège les vêtements du bébé qui mange.
+berceau:Petit lit qui se balance ; la Mésopotamie fut celui de la civilisation.
+béret:Couvre-chef basque, plat et rond.
+bibelot:Petit objet décoratif posé sur l'étagère.
+blouson:Veste courte en cuir des motards.
+bocal:Récipient de verre pour les conserves ou le poisson rouge.
+boîte:À lettres, à musique ou de nuit, je contiens toujours quelque chose.
+bonnet:De laine sur la tête ; c'est… blanc et blanc… quand c'est pareil.
+botte:Chaussure haute pour la pluie ; de foin, j'y cache une aiguille.
+bottine:Petite chaussure montante à lacets.
+bouchon:Je ferme la bouteille ; sur l'autoroute, je bloque la circulation.
+boucle:D'oreille ou de ceinture ; on la ferme quand on se tait.
+bougeoir:Petit support où l'on plante une chandelle.
+bougie:Je fonds en éclairant ; on souffle les miennes à l'anniversaire.
+bouilloire:Je siffle quand l'eau est chaude pour le thé.
+bouillotte:Je réchauffe les pieds dans le lit en hiver.
+boussole:Mon aiguille indique le nord ; perdre la mienne, c'est s'affoler.
+bouteille:Prendre de la…, c'est vieillir ; on me jette à la mer avec un message.
+bouton:Je ferme la chemise ; sur le nez, je suis un petit souci d'adolescent.
+bracelet:Je fais le tour du poignet.
+briquet:Petit appareil qui fait jaillir la flamme.
+broche:Bijou épinglé sur la veste, ou tige pour rôtir.
+brosse:À dents ou à cheveux ; passer la mienne, c'est flatter.
+brouette:J'ai une roue et deux bras pour transporter la terre.
+buffet:Meuble de salle à manger, ou repas où l'on se sert soi-même.
+bureau:Meuble où l'on travaille, ou pièce entière.
+cabas:Grand sac à provisions qu'on porte au marché.
+cadenas:Je verrouille le casier ou le vélo avec un code.
+cadre:J'entoure un tableau ; je suis aussi un employé supérieur.
+cahier:Pages reliées où l'écolier écrit ses leçons.
+caisse:Grande boîte ; j'encaisse aussi l'argent au magasin.
+calculatrice:Je fais les additions à ta place.
+calendrier:Je montre les jours et les mois ; l'Avent me remplit de chocolats.
+caméra:Je filme ; cachée, je piège les passants.
+canne:Bâton d'appui pour marcher ; à pêche, je lance la ligne.
+carillon:Ensemble de cloches qui joue un air.
+cartable:Sac de l'écolier, lourd de livres.
+carton:Boîte de déménagement ; rouge, j'exclus le joueur.
+casier:Petit compartiment fermé ; judiciaire, je garde le passé.
+casque:Je protège la tête à moto ; audio, je couvre les oreilles.
+casquette:Couvre-chef à visière.
+cassette:Petit boîtier à bande magnétique, ou coffret à trésor.
+ceinture:Je tiens le pantalon ; noire, je récompense le judoka.
+cendrier:Petit récipient pour les mégots.
+chaînette:Fin collier de maillons qui porte un pendentif.
+chaise:On s'assoit dessus ; être entre deux, c'est hésiter.
+chandelier:Grand support à plusieurs branches pour les bougies.
+chandelle:Je ne vaux pas le jeu ; on me tient pour quelqu'un qui dérange.
+chapeau:On me tire pour saluer ; le magicien en sort un lapin.
+chargeur:Je redonne vie à la batterie du téléphone.
+chaudron:Grande marmite de la sorcière.
+chaussette:Je vais par paire et l'une disparaît toujours dans la machine.
+chaussure:Trouver… à son pied, c'est rencontrer l'âme sœur.
+chemise:Je me boutonne sur la poitrine ; cartonnée, je range les papiers.
+chemisier:Haut boutonné pour femme.
+chevalet:Support où le peintre pose sa toile.
+chevalière:Bague gravée d'armoiries portée au petit doigt.
+chiffon:Bout de tissu pour essuyer ; parler…, c'est parler mode.
+cintre:J'accroche les vêtements dans l'armoire.
+clairon:Instrument militaire qui sonne le réveil.
+classeur:Je range les feuilles perforées dans mes anneaux.
+clavier:Je porte les touches de l'ordinateur ou du piano.
+cloche:Je sonne dans le campanile ; on me traite aussi d'imbécile.
+clochette:Petite sonnette au cou des vaches ou de la fée.
+coffre:Je garde le trésor ; je suis aussi à l'arrière de la voiture.
+collier:Je pare le cou ; reprendre le mien, c'est retourner au travail.
+commode:Meuble à tiroirs ; je suis aussi pratique.
+compas:Je trace des cercles ; avoir le mien dans l'œil, c'est mesurer juste.
+coquetier:Petit support pour l'œuf du petit déjeuner.
+corde:Elle a plusieurs à son arc ; on la saute à la récréation.
+cordon:Petit lien ; ombilical, il relie la mère à l'enfant.
+couette:Je couvre le lit ; je suis aussi une queue de cheveux.
+coupelle:Petit récipient creux pour les amuse-bouches.
+coussin:Petit oreiller décoratif du canapé.
+couvercle:Je ferme la casserole ; chaque pot a le sien.
+couverture:Je tiens chaud au lit ; tirer la mienne à soi, c'est s'attribuer le mérite.
+cravate:Bande de tissu nouée au cou des hommes en costume.
+crayon:Je dessine et je me taille ; ma mine s'use.
+crochet:Je suspends ; c'est aussi un coup de poing ou un détour.
+cuvette:Bassine ; je suis aussi un creux de terrain.
+dentier:Fausses dents qu'on pose dans un verre la nuit.
+dentifrice:Pâte qu'on presse sur la brosse.
+diadème:Couronne légère des princesses.
+disquette:Petit carré de plastique qui mémorisait les fichiers autrefois.
+domino:Pièce marquée de points ; je tombe en entraînant les autres.
+dossier:Je soutiens le dos de la chaise ; je contiens aussi des papiers.
+drap:Je couvre le matelas ; être dans de beaux…, c'est être mal parti.
+drapeau:Je flotte au vent aux couleurs du pays.
+écharpe:Je réchauffe le cou ; tricolore, je distingue le maire.
+échelle:J'ai des barreaux pour grimper ; je mesure aussi les cartes.
+échiquier:Plateau de soixante-quatre cases noires et blanches.
+écran:Je diffuse les images ; je fais aussi barrière.
+écritoire:Petite boîte ou pupitre pour écrire des lettres.
+écrou:Je me visse sur un boulon.
+édredon:Gros couvre-pied rempli de plumes.
+égouttoir:J'accueille la vaisselle mouillée.
+encrier:Petit pot d'où l'on tirait l'encre avec la plume.
+entonnoir:Cône qui aide à verser sans renverser.
+enveloppe:Je protège la lettre ; on me cachette.
+épingle:Tirer la sienne du jeu, c'est se sortir d'affaire ; à nourrice, je ferme.
+escabeau:Petite échelle pliante.
+escarpin:Chaussure élégante à talon.
+étagère:Planche fixée au mur pour poser des livres.
+étau:Je serre les pièces sur l'établi ; être pris dans le mien, c'est être coincé.
+étui:Je protège les lunettes ou le violon.
+éventail:Je rafraîchis en m'ouvrant ; je suis aussi une gamme de choix.
+évier:Bac de la cuisine où l'on fait la vaisselle.
+fauteuil:Siège à bras ; arriver dans le mien, c'est gagner facilement.
+fenêtre:Je donne sur la rue ; jeter l'argent par la mienne, c'est gaspiller.
+fermeture:Éclair, je zippe le blouson.
+feutre:Crayon à pointe molle ; chapeau de laine aussi.
+ficelle:Petite corde ; je suis aussi un pain fin et une astuce.
+flacon:Petite bouteille de parfum ; qu'importe le… pourvu qu'on ait l'ivresse.
+foulard:Carré de soie noué au cou.
+fronde:Lance-pierre de David contre Goliath ; une révolte aussi.
+gamelle:Récipient du soldat ou du chien ; prendre une…, c'est tomber.
+gant:Je vais comme un… quand je conviens parfaitement ; on me jette pour défier.
+gilet:Veste sans manches ; de sauvetage, je flotte.
+girouette:Je tourne au vent sur le toit ; on traite ainsi un indécis.
+gobelet:Petit verre en plastique ou en carton.
+gomme:J'efface les erreurs du crayon.
+gourde:Je transporte l'eau en randonnée ; on traite aussi ainsi une sotte.
+grelot:Petite boule sonore ; attacher le mien, c'est oser le premier pas.
+guéridon:Petite table ronde à un pied.
+guirlande:Je décore le sapin de lumières.
+hache:Outil du bûcheron ; enterrer la mienne de guerre, c'est faire la paix.
+hamac:Toile suspendue entre deux arbres pour la sieste.
+hameçon:Mordre au mien, c'est se faire avoir.
+horloge:Je donne l'heure au mur ; biologique, je règle le sommeil.
+houppette:Petit tampon pour poudrer le visage.
+imperméable:Manteau qui laisse glisser la pluie.
+imprimante:Je couche les documents sur papier.
+interphone:Je permets de parler avec la porte d'entrée.
+interrupteur:J'allume et j'éteins d'un clic.
+jarretelle:Bande élastique qui retient le bas.
+jerrican:Bidon d'essence ou d'eau.
+jouet:Objet de jeu des enfants ; être le mien, c'est être manipulé.
+judas:Petit trou dans la porte pour regarder ; un traître aussi.
+jupe:Vêtement féminin évasé ; être dans les miennes, c'est être collé à sa mère.
+lacet:Cordon qui ferme la chaussure ; un virage serré aussi.
+lampadaire:Grande lampe sur pied ou réverbère de rue.
+lampe:À huile ou de chevet ; d'Aladin, j'abrite un génie.
+lampion:Lanterne de papier des fêtes ; scander sur l'air des…
+lanterne:Être la rouge, c'est arriver dernier ; je suis une lampe portative.
+lessive:Poudre ou liquide pour laver le linge.
+lingette:Petit carré humide jetable pour nettoyer.
+livre:J'ai des pages ; parler comme moi, c'est parler savamment.
+loquet:Petite barre qui ferme une porte.
+loupe:Je grossis les choses ; Sherlock Holmes ne me quitte pas.
+lucarne:Petite fenêtre dans le toit ; au football, le haut du filet.
+lunette:Je corrige la vue ; astronomique, je regarde les étoiles.
+lustre:Je pends du plafond de cristal ; j'indique aussi cinq ans.
+machine:À laver ou à café, je fais le travail à ta place.
+magnétoscope:J'enregistrais les émissions sur cassette.
+maillet:Marteau de bois ; au croquet, je frappe la boule.
+mallette:Petite valise du médecin ou de l'homme d'affaires.
+manivelle:Je tourne pour actionner ; donner le premier tour de la mienne.
+manteau:Je couvre l'hiver ; sous le mien, c'est en cachette.
+mappemonde:Carte du monde en deux hémisphères.
+marionnette:Je bouge grâce à des fils ou une main.
+marteau:J'enfonce les clous ; être…, c'est être fou.
+masque:Je cache le visage au carnaval.
+massue:Gros bâton de l'homme préhistorique ; un coup de… assomme.
+matelas:Je rends le lit moelleux.
+mèche:De cheveux ou de bougie ; vendre la mienne, c'est trahir un secret.
+médaillon:Bijou qui s'ouvre sur une photo.
+mètre:Je mesure la longueur ; ruban ou pliant.
+meuble:Objet de la maison ; une terre… est facile à travailler.
+micro:J'amplifie la voix ; caché, j'espionne.
+minuteur:Je sonne quand les œufs sont cuits.
+miroir:Mon beau…, dis-moi qui est la plus belle.
+mitaine:Gant sans bout de doigts.
+montre:Je donne l'heure au poignet ; contre la mienne, on se presse.
+moquette:Tapis qui couvre tout le sol.
+mortier:Bol où l'on pile ; je suis aussi un canon et le ciment du maçon.
+mouchoir:Je recueille les larmes et les rhumes.
+moufle:Gant d'hiver où les doigts restent ensemble.
+mousqueton:Anneau de grimpeur qui s'ouvre et se referme.
+napperon:Petite pièce de dentelle sous le vase.
+niche:Petite maison du chien ; fiscale, j'aide à payer moins.
+ordinateur:Je calcule, je navigue sur le web et je plante parfois.
+oreiller:Je soutiens la tête la nuit ; je recueille les confidences.
+oreillette:Petit écouteur sans fil ; je suis aussi une cavité du cœur.
+paillasse:Matelas garni de chaume ; plan de travail du laboratoire aussi.
+paillasson:Je m'étale devant la porte pour qu'on s'essuie les pieds.
+panier:Je transporte les courses ; mettre dans le même…, c'est confondre.
+pantalon:Je couvre les deux jambes.
+pantoufle:Chaussure douillette de la maison.
+paquet:Colis emballé ; mettre le mien, c'est tout donner.
+parapluie:Je m'ouvre quand il pleut ; ouvrir le mien, c'est se couvrir.
+parasol:Je fais de l'ombre sur la plage.
+paravent:Cloison mobile pliante pour se changer à l'abri.
+parfum:Être au mien, c'est être au courant ; je sens bon.
+parka:Gros manteau à capuche fourrée.
+patère:Crochet fixé au mur pour accrocher les manteaux.
+peigne:Je démêle les cheveux ; passer au fin, c'est examiner minutieusement.
+pelle:Je creuse la terre ; rouler la mienne, c'est embrasser.
+pelote:De laine, je deviens tricot ; je suis aussi un sport basque.
+peluche:Doudou à poils doux ; je suis aussi une petite boule sur le pull.
+pendentif:Bijou suspendu à une chaîne.
+penderie:Placard où l'on suspend les vêtements.
+pendule:Je fais tic-tac sur la cheminée ; remettre les miennes à l'heure.
+perceuse:Je fais des trous dans le mur en vrombissant.
+pichet:Petite cruche pour servir le vin ou l'eau.
+pilon:J'écrase dans le mortier ; je suis aussi une cuisse de poulet.
+pince:J'attrape ; à linge, je retiens le linge sur le fil.
+placard:Armoire encastrée ; y être, c'est être mis à l'écart.
+plumeau:J'époussette les bibelots avec mon bouquet de duvet d'autruche.
+pochette:Petit sac de soirée, ou mouchoir qui dépasse de la veste.
+poignard:Arme courte ; un coup de lui dans le dos est une trahison.
+poignée:Je me tourne pour ouvrir la porte ; de main, je salue.
+porte:On l'ouvre ou on la ferme ; être mis à la mienne, c'est être renvoyé.
+portefeuille:Je garde les billets ; ministériel, je suis un domaine.
+portemanteau:Je tiens les vestes dans l'entrée.
+poubelle:Je recueille les déchets.
+poupée:Jouet à figure humaine ; russe, je me cache dans une autre.
+pull:Tricot qu'on enfile par la tête.
+punaise:Je fixe les affiches ; je suis aussi un insecte.
+pupitre:Petit bureau incliné de l'écolier ou du chef d'orchestre.
+puzzle:Je me reconstitue pièce par pièce.
+pyjama:Tenue pour dormir.
+quinquet:Lampe à huile ancienne ; ouvrir les miens, c'est ouvrir les yeux.
+radiateur:Je chauffe la pièce.
+rallonge:Fil électrique supplémentaire ; aussi une planche de table.
+rasoir:Je coupe la barbe ; être…, c'est être ennuyeux.
+râteau:Je ramasse les feuilles ; me prendre, c'est être éconduit.
+récipient:Je contiens des liquides ou des solides.
+réfrigérateur:Je garde les aliments au frais.
+règle:Je trace des traits droits ; en être dans les miennes, c'est être en ordre.
+remorque:Je suis tirée par la voiture ; être à la mienne, c'est suivre.
+réveil:Je sonne le matin trop tôt.
+robe:Je suis la tenue de la mariée ; de chambre, je suis un peignoir.
+robinet:J'ouvre l'eau ; à paroles, je ne m'arrête pas.
+sablier:Je mesure le temps qui s'écoule grain par grain.
+sacoche:Sac en bandoulière du facteur.
+salière:Petit pot percé pour le sel.
+salopette:Pantalon à bretelles et bavette.
+sandale:Chaussure ouverte d'été.
+savon:Je mousse ; passer un…, c'est gronder.
+scie:J'ai des dents pour couper le bois ; une rengaine aussi.
+seau:Récipient à anse ; il pleut à… .
+seringue:J'injecte le vaccin.
+serrure:Le trou de la mienne attire les curieux.
+short:Pantalon court d'été.
+sifflet:Je signale la faute de l'arbitre ; couper le mien, c'est laisser sans voix.
+sommier:Je soutiens le matelas.
+sonnette:Je retentis à la porte ; d'alarme, on me tire.
+soucoupe:Je porte la tasse ; volante, je viens d'ailleurs.
+store:Je baisse pour faire de l'ombre.
+stylo:J'écris à l'encre ; à bille ou à plume.
+survêtement:Tenue de sport molletonnée.
+table:On s'y met pour manger ; faire… rase, c'est repartir de zéro.
+tablette:De chocolat ou numérique ; tactile.
+tabouret:Siège sans dossier ni bras.
+tamis:Je sépare le fin du gros ; passer au mien, c'est examiner.
+tapis:Volant chez Aladin ; envoyer au…, c'est mettre au sol.
+tasseau:Petite pièce de bois qui soutient une étagère.
+télécommande:Je change de chaîne depuis le canapé.
+téléphone:Arabe quand le message se déforme ; je sonne.
+télévision:Petit écran du salon.
+tenaille:Outil pour arracher les clous ; être pris en…, c'est être coincé.
+thermomètre:Je mesure la fièvre.
+thermos:Bouteille qui garde le café chaud.
+timbale:Gobelet de métal ; décrocher la mienne, c'est réussir.
+tirelire:Cochon de porcelaine qui garde les pièces.
+tiroir:Je coulisse dans le meuble ; à double fond, je cache.
+tisonnier:Tige de fer pour attiser le feu.
+toboggan:Les enfants glissent sur moi au parc.
+tondeuse:Je coupe le gazon ou les cheveux.
+toque:Haute coiffe blanche du chef cuisinier.
+torchon:Il brûle entre deux personnes fâchées ; j'essuie la vaisselle.
+toupie:Je tourne sur ma pointe.
+tournebroche:Je fais pivoter le rôti devant le feu de la cheminée.
+tournevis:Je visse et je dévisse.
+traversin:Long oreiller cylindrique qui occupe toute la largeur du lit.
+trépied:Support à trois pieds de l'appareil photo.
+tréteau:Support pour une table de fortune ; monter sur les miens, c'est jouer la comédie.
+tricot:Vêtement de laine fait aux aiguilles.
+trottinette:Planche à deux roues et à guidon.
+trousse:Je range crayons et gommes ; avoir quelqu'un à ses…, c'est être poursuivi.
+truelle:Petite pelle du maçon pour étaler le mortier.
+tuile:Couverture du toit ; une mauvaise surprise aussi.
+turban:Longue bande enroulée autour de la tête.
+tutu:Jupe de tulle de la danseuse classique.
+tuyau:Je fais passer l'eau ; donner le mien, c'est donner un bon conseil.
+urne:On y glisse son bulletin de vote.
+ustensile:Outil de cuisine.
+vaisselle:Assiettes et plats ; la casser, c'est se disputer.
+valise:Je pars en voyage ; faire la mienne, c'est partir.
+vaporisateur:Je diffuse un liquide en fines gouttelettes.
+vase:Je reçois le bouquet ; la goutte d'eau me fait déborder.
+veilleuse:Petite lumière qui rassure la nuit ; mettre en…, c'est ralentir.
+ventilateur:Je brasse l'air en été.
+ventouse:Je colle par aspiration.
+verrou:Je ferme la porte ; sous les miens, on est en prison.
+vestibule:Pièce d'entrée de la maison.
+vitrine:Je montre la marchandise derrière une vitre.
+voilage:Rideau léger et transparent.
+volet:Je ferme la fenêtre ; trié sur le mien, c'est soigneusement choisi.
+wagonnet:Petit chariot sur rails de la mine.

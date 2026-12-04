@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="theme-color" content="#0f3d2e">
+<title>Mot Caché, Mot Trouvé</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23f6efdf'/><text x='16' y='23' font-size='20' font-family='Georgia' font-weight='700' text-anchor='middle' fill='%230f3d2e'>?</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bandeau" class="bandeau cache"></div>
+<div id="toast" class="toast cache"></div>
+
+<!-- Accueil -->
+<main id="accueil" class="ecran carte-centre">
+  <div class="logo"><span class="tuile">M</span><span class="tuile vide"></span><span class="tuile">T</span></div>
+  <h1 class="titre">Mot Caché, Mot Trouvé</h1>
+  <p class="sous-titre">Le même mot pour tous · 5 manches de 60 secondes · 2 à 8 joueurs</p>
+  <label class="champ">Ton pseudo<input id="pseudoAccueil" maxlength="16" autocomplete="nickname" placeholder="ex. Aïcha"></label>
+  <button id="btnCreer" class="btn principal">Créer un salon</button>
+  <p id="erreurAccueil" class="erreur"></p>
+  <details class="regles"><summary>Comment jouer ?</summary>
+    <p>Tout le salon cherche <strong>le même mot en même temps</strong>, guidé par la même <strong>énigme</strong>. Chaque manche dure 60 secondes. Une lettre est offerte à tout le monde au départ.</p>
+    <p>Tu peux appuyer sur <strong>« Révéler une lettre »</strong> : la lettre n'apparaît que sur ton écran, mais elle coûte des points d'autonomie. Les autres font leur propre choix.</p>
+    <p>Une bonne réponse rapporte jusqu'à <strong>20 points</strong> : 5 pour le mot trouvé, jusqu'à 10 d'autonomie (moins tu prends d'indices, plus tu gardes de points) et jusqu'à 5 de rapidité. Tu as deux tentatives par manche. Les accents et les majuscules sont facultatifs.</p>
+    <p>Après 5 manches, le meilleur total sur 100 gagne.</p>
+  </details>
+</main>
+
+<!-- Rejoindre -->
+<main id="rejoindre" class="ecran carte-centre cache">
+  <h1>Rejoindre le salon <span id="codeRejoindre" class="code"></span></h1>
+  <p id="nbRejoindre" class="discret"></p>
+  <div id="formRejoindre">
+    <label class="champ">Ton pseudo<input id="pseudoRejoindre" maxlength="16" autocomplete="nickname"></label>
+    <button id="btnRejoindre" class="btn principal">Entrer dans le salon</button>
+  </div>
+  <p id="erreurRejoindre" class="erreur"></p>
+  <a href="/" class="lien-discret">Créer plutôt un nouveau salon</a>
+</main>
+
+<!-- Salon d'attente -->
+<main id="salon" class="ecran cache">
+  <header class="entete"><h1>Salon <span id="codeSalon" class="code"></span></h1><span id="nbJoueurs" class="discret"></span></header>
+  <section class="bloc">
+    <h2>Invite tes amis</h2>
+    <div class="lien"><input id="lienInvitation" readonly><button id="btnCopier" class="btn">Copier</button></div>
+    <a id="btnWhatsapp" class="btn whatsapp" target="_blank" rel="noopener">Partager sur WhatsApp</a>
+  </section>
+  <section class="bloc"><h2>Joueurs</h2><ul id="listeJoueurs" class="joueurs"></ul></section>
+  <section id="reglagesHote" class="bloc">
+    <h2>Réglages</h2>
+    <label class="champ">Thème<select id="selTheme"></select></label>
+    <label class="champ">Niveau<select id="selDiff"></select></label>
+    <p id="infoReglages" class="discret"></p>
+    <button id="btnLancer" class="btn principal">Lancer la partie</button>
+    <p id="aideLancer" class="discret"></p>
+  </section>
+  <section id="attenteInvite" class="bloc cache"><p id="resumeReglages"></p><p class="discret">L'organisateur va lancer la partie…</p></section>
+</main>
+
+<!-- Décompte -->
+<div id="decompte" class="voile decompte cache"><div><p id="decompteManche" class="discret"></p><p id="decompteChiffre" class="chiffre"></p></div></div>
+
+<!-- Manche -->
+<main id="jeu" class="ecran cache">
+  <div class="haut">
+    <header class="barre-jeu">
+      <span id="infoManche" class="manche"></span>
+      <span id="infoCategorie" class="categorie"></span>
+      <span id="chrono" class="chrono"></span>
+    </header>
+    <div class="chrono-barre"><i id="chronoBarre"></i></div>
+    <p id="enigme" class="enigme"></p>
+    <div id="motCache" class="mot" aria-live="polite"></div>
+    <form id="formMot" class="saisie-ligne" autocomplete="off">
+      <input id="saisie" placeholder="Écris le mot ici" autocapitalize="characters" autocorrect="off" spellcheck="false" maxlength="30" enterkeyhint="done">
+      <button id="btnValider" type="submit" class="btn principal">J’ai trouvé !</button>
+    </form>
+    <div class="outils">
+      <button id="btnIndice" type="button" class="btn indice">Révéler une lettre</button>
+      <span id="compteurs" class="compteurs"></span>
+    </div>
+    <p id="retour" class="retour"></p>
+  </div>
+  <section class="bloc petit"><h2>Dans le salon</h2><ul id="listeJeu" class="joueurs compact"></ul><p class="discret">Les réponses et les indices de chacun restent secrets jusqu’au bilan.</p></section>
+  <button id="btnQuitter" class="lien-discret">Quitter le salon</button>
+</main>
+
+<!-- Bilan de manche / classement final -->
+<main id="bilan" class="ecran cache">
+  <p id="bilanEtape" class="etape"></p>
+  <h1 id="bilanTitre" class="bilan-titre"></h1>
+  <div id="bilanMot" class="mot"></div>
+  <p id="bilanDefinition" class="definition"></p>
+  <div id="bilanTable" class="table-defile"></div>
+  <div id="bilanListe" class="liste-depliable"></div>
+  <div class="bilan-actions">
+    <p id="bilanDecompte" class="decompte-bilan"></p>
+    <button id="btnPret" class="btn principal">Prêt</button>
+    <p id="bilanAide" class="discret"></p>
+  </div>
+</main>
+
+<script src="/lib/regles.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

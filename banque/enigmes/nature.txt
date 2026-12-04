@@ -1,0 +1,284 @@
+acacia:Arbre aux grappes de fleurs blanches dont on fait des beignets, et aux épines dans la savane.
+affluent:Je ne vais pas jusqu'à la mer : je me jette dans un cours d'eau plus grand.
+agave:Plante grasse du Mexique dont on tire la tequila.
+ajonc:Arbuste épineux aux fleurs jaunes des landes bretonnes.
+algue:Plante marine qui s'emmêle autour des chevilles et enveloppe les makis.
+alizé:Vent régulier des tropiques qui poussait les voiliers vers les Amériques.
+amaryllis:Bulbe d'hiver aux grandes trompettes rouges en pot.
+arbre:Il cache parfois la forêt ; on y grimpe pour cueillir les fruits.
+arbuste:Plus petit que le géant de la forêt, plus grand qu'un buisson.
+archipel:Ensemble d'îles groupées comme un collier sur la mer.
+argile:Terre que le potier façonne et que l'on cuit.
+atoll:Anneau de corail entourant un lagon turquoise.
+aubépine:Arbuste épineux aux fleurs blanches, symbole de mai.
+aurore:Lueur rose qui précède le lever du jour ; boréale, je danse dans le ciel du Nord.
+automne:Saison où les feuilles tombent et où l'on ramasse les champignons.
+avalanche:Coulée de neige qui dévale la montagne ; un grand nombre de choses aussi.
+averse:Pluie soudaine et brève qui fait courir les passants.
+azalée:Arbuste fleuri des terres acides, cousin du rhododendron.
+baie:Petit fruit charnu, ou échancrure du littoral.
+bambou:Je pousse très vite et le panda me dévore ; avoir le coup de…, c'est être épuisé.
+banquise:Mer gelée où vivent ours blancs et phoques.
+baobab:Arbre géant d'Afrique au tronc énorme, que le Petit Prince craignait.
+basalte:Roche volcanique noire qui forme parfois des orgues.
+bégonia:Fleur de balcon aux feuilles charnues.
+berge:Bord d'une rivière où l'on se promène.
+biodiversité:Richesse de toutes les formes de vie sur Terre.
+bleuet:Fleur azur des champs de blé, symbole des anciens combattants.
+blizzard:Vent glacial chargé de neige des grands froids du Nord.
+bocage:Paysage de champs entourés de haies, typique de l'Ouest.
+bonsaï:Arbre miniature cultivé en pot à la japonaise.
+bosquet:Petit groupe d'arbres au milieu d'un champ.
+boue:Terre mêlée d'eau où les cochons se roulent.
+bouleau:Arbre à l'écorce blanche qui se détache en feuilles.
+bourgeon:Je promets une feuille ou une fleur au printemps.
+bourrasque:Coup de vent violent et soudain.
+branche:Bras de l'arbre ; scier la mienne, c'est se nuire.
+brindille:Petite branche sèche qui craque sous les pas.
+brise:Vent léger et doux du bord de mer.
+brouillard:Je cache le paysage ; être dans le mien, c'est ne rien comprendre.
+brousse:Végétation sauvage des savanes africaines.
+bruine:Pluie très fine et persistante.
+bruyère:Petite plante violette des landes.
+buisson:Arbuste touffu ; Moïse en vit un ardent.
+butte:Petite colline ; Montmartre en est une célèbre.
+cactus:Plante du désert hérissée d'épines ; c'est aussi un problème épineux.
+caillou:Petite pierre ; le Petit Poucet en sème pour retrouver son chemin.
+calcaire:Roche blanche qui dépose aussi du tartre dans les bouilloires.
+camélia:Fleur d'hiver qu'une dame portait dans un roman de Dumas fils.
+campagne:Loin de la ville ; c'est aussi une période électorale.
+canyon:Gorge profonde creusée par une rivière, grand au Colorado.
+capucine:Fleur orange comestible ; une ronde enfantine dit « dansons la… ».
+cascade:Chute d'eau ; une série d'événements aussi.
+caverne:Grotte où vivaient, dit-on, les premiers hommes ; Ali Baba en ouvrit une.
+cèdre:Grand conifère du Liban, figuré sur son drapeau.
+cerisier:Ses fleurs roses annoncent le printemps au Japon.
+chardon:Plante piquante, emblème de l'Écosse et festin des ânes.
+châtaignier:Arbre dont les fruits piquants tombent en automne.
+chêne:Arbre robuste aux glands ; un roseau fait la leçon à mon orgueil.
+chèvrefeuille:Liane aux fleurs très parfumées du soir.
+chrysanthème:Fleur d'automne qu'on porte aux cimetières en novembre.
+cime:Sommet d'un arbre ou d'une montagne.
+clairière:Espace sans arbres au milieu de la forêt.
+climat:Temps qu'il fait en moyenne sur une région.
+cocotier:Palmier des plages tropicales ; secouer le mien, c'est bousculer les habitudes.
+cognassier:Arbre dont les fruits durs font une pâte de fruit.
+colline:Petite élévation douce du terrain.
+comète:Astre chevelu à longue queue lumineuse.
+compost:Déchets végétaux qui deviennent engrais.
+conifère:Arbre à aiguilles qui porte des cônes.
+continent:Grande masse de terre entourée d'océans.
+coquelicot:Fleur rouge fragile des champs de blé.
+crachin:Pluie fine et serrée de Bretagne.
+crépuscule:Lumière déclinante du soir ; celui des dieux est wagnérien.
+crevasse:Fente profonde dans un glacier.
+crique:Petite baie abritée entre des rochers.
+cristal:Minéral transparent aux faces régulières ; je tinte quand on trinque.
+crocus:Petite fleur qui perce la neige au printemps ; mes pistils donnent le safran.
+cumulus:Nuage blanc et cotonneux du beau temps.
+cyclone:Tempête tournante des tropiques.
+cyprès:Arbre élancé des cimetières et de la Provence.
+dahlia:Grosse fleur d'été aux pétales nombreux, venue du Mexique.
+delta:Embouchure en éventail ; je suis aussi une lettre grecque triangulaire.
+désert:Étendue aride de sable ou de pierres ; prêcher dans le mien, c'est parler en vain.
+digitale:Fleur en doigt de gant, toxique mais médicinale.
+dune:Colline de sable sculptée par le vent.
+éboulement:Chute de rochers ou de terre.
+éclaircie:Trouée de soleil entre deux averses.
+écorce:Peau de l'arbre.
+écosystème:Milieu où vivent ensemble des êtres qui dépendent les uns des autres.
+écume:Mousse blanche des vagues ; celle des jours est passagère.
+églantier:Rosier sauvage qui donne le gratte-cul.
+embouchure:Endroit où le fleuve rejoint la mer.
+épine:Il n'y a pas de rose sans moi ; on m'enlève du pied quand on est soulagé.
+équinoxe:Jour où le jour et la nuit durent autant.
+érable:Ma feuille orne le drapeau du Canada et ma sève devient sirop.
+estuaire:Large embouchure soumise aux marées.
+étang:Petite étendue d'eau douce et calme.
+eucalyptus:Arbre australien des koalas, à l'odeur médicinale.
+falaise:Paroi abrupte au bord de la mer, blanche à Étretat.
+faune:Ensemble des animaux d'une région ; dieu mi-homme mi-bouc aussi.
+feuillage:Ensemble des parures vertes d'un arbre.
+feuille:Verte sur l'arbre ou blanche sur le bureau ; je tremble comme moi.
+fjord:Bras de mer étroit entre de hautes falaises en Norvège.
+fleur:Je m'épanouis au printemps ; faire une…, c'est accorder une faveur.
+fleuve:Grand cours d'eau qui se jette dans la mer.
+flocon:Cristal de neige unique qui tombe doucement.
+flore:Ensemble des plantes d'une région.
+forêt:Elle cache parfois l'arbre… ou l'inverse ; Brocéliande en est une.
+fougère:Plante sans fleurs aux frondes enroulées.
+frêne:Arbre au bois souple, utilisé pour les manches d'outils.
+fuchsia:Fleur pendante en clochettes ; aussi une couleur rose vif.
+galet:Pierre polie par la mer.
+gardénia:Fleur blanche très parfumée qu'on porte à la boutonnière.
+genêt:Arbuste aux fleurs jaunes, emblème des Plantagenêts.
+géranium:Fleur rouge des balcons et des fenêtres.
+geyser:Jet d'eau chaude qui jaillit du sol en Islande.
+giboulée:Averse soudaine de mars, mêlée de grêle.
+givre:Fine couche de glace blanche sur les branches.
+glaise:Terre grasse et collante, bonne pour la poterie.
+glycine:Liane aux grappes mauves qui retombent des pergolas.
+golfe:Grande échancrure de la mer dans la côte.
+gorge:Vallée étroite et encaissée ; je suis aussi le devant du cou.
+graine:Petite promesse de plante ; en prendre de la mienne, c'est prendre exemple.
+granit:Roche dure et mouchetée de Bretagne.
+gravier:Petits cailloux des allées.
+grêle:Billes de glace qui tombent du ciel en été.
+grotte:Cavité naturelle dans la roche, parfois ornée de peintures préhistoriques.
+haie:Rangée d'arbustes qui borde les champs ; les coureurs en franchissent aussi.
+harmattan:Vent sec et poussiéreux qui souffle du Sahara sur l'Afrique de l'Ouest.
+herbe:On la coupe sous le pied ; mauvaise, elle pousse partout.
+hêtraie:Forêt de hêtres.
+hêtre:Arbre à l'écorce lisse et grise dont les fruits sont les faînes.
+hiver:Saison froide où la neige tombe.
+horizon:Ligne où le ciel semble toucher la terre.
+hortensia:Arbuste aux grosses boules de fleurs bleues ou roses.
+houx:Arbuste aux feuilles piquantes et aux baies rouges de Noël.
+humidité:Eau présente dans l'air, qui fait friser les cheveux.
+humus:Terre noire et riche faite de feuilles décomposées.
+iceberg:Bloc de glace flottant ; on n'en voit que la pointe.
+inondation:L'eau qui déborde et envahit les terres.
+iris:Fleur violette en forme de sceptre ; je suis aussi dans l'œil.
+jardin:Il faut cultiver le sien, conseille Candide.
+jasmin:Petite fleur blanche très parfumée des nuits d'été.
+jonquille:Fleur jaune des sous-bois au printemps.
+jungle:Forêt dense et touffue ; la loi y est celle du plus fort.
+lagon:Étendue d'eau calme protégée par un récif.
+lagune:Étendue d'eau salée séparée de la mer par un cordon de sable.
+lande:Terre sauvage de bruyères et d'ajoncs.
+lavande:Fleur violette de Provence qui parfume les armoires.
+lave:Roche en fusion qui coule du volcan.
+liane:Tarzan s'y balance d'arbre en arbre.
+lichen:Association d'une algue et d'un champignon sur les rochers.
+lierre:Plante grimpante qui s'accroche aux murs ; je meurs où je m'attache.
+lilas:Arbuste aux grappes mauves très parfumées de mai.
+lotus:Fleur sacrée qui sort pure de la boue ; une position de yoga porte mon nom.
+lune:Être dans la mienne, c'est rêvasser ; je tourne autour de la Terre.
+magma:Roche fondue sous la croûte terrestre ; un mélange confus aussi.
+magnolia:Arbre aux grandes fleurs blanches et parfumées.
+mangrove:Forêt aux racines dans l'eau salée des côtes tropicales.
+marais:Terrain gorgé d'eau peuplé de roseaux.
+marécage:Terrain boueux et humide où l'on s'enlise.
+marée:Montée et descente de la mer deux fois par jour ; noire, elle est polluante.
+marguerite:Je t'aime un peu, beaucoup… on effeuille mes pétales blancs.
+marronnier:Arbre des avenues aux fruits brillants ; je suis aussi un sujet de presse qui revient chaque année.
+massif:Ensemble de montagnes ou plate-bande fleurie.
+méandre:Courbe sinueuse d'une rivière.
+mélèze:Conifère qui perd ses aiguilles en hiver.
+météo:Bulletin qui annonce le temps du lendemain.
+mimosa:Petites boules jaunes parfumées de février sur la Côte d'Azur.
+mistral:Vent violent du nord qui descend la vallée du Rhône.
+montagne:Gravir la mienne ; c'est aussi un tas de choses.
+moraine:Débris rocheux entassés par un glacier.
+mousson:Saison des grandes pluies en Asie.
+muguet:Clochettes blanches porte-bonheur du premier mai.
+myosotis:Petite fleur bleue dont le nom anglais demande de ne pas l'oublier.
+myrte:Arbuste méditerranéen dont on fait une liqueur en Corse.
+narcisse:Fleur printanière ; un jeune homme amoureux de son reflet porte aussi mon nom.
+nectar:Liquide sucré des fleurs ; boisson des dieux de l'Olympe.
+neige:Blanche et froide, elle fond au soleil.
+nénuphar:Feuille flottante où se pose la grenouille ; Monet m'a peint sans fin.
+névé:Plaque de neige durcie en montagne qui ne fond pas l'été.
+noisetier:Arbuste dont les fruits ravissent les écureuils.
+noyer:Arbre aux fruits en coque ; c'est aussi couler sous l'eau.
+nuage:Je flotte dans le ciel ; être sur le mien, c'est planer.
+nuée:Gros nuage ou grande multitude d'insectes.
+oasis:Îlot de verdure au milieu du désert.
+océan:Vaste étendue d'eau salée ; Pacifique ou Atlantique.
+olivier:Arbre méditerranéen dont un rameau symbolise la paix.
+orage:Il gronde, éclaire et tonne ; il y en a dans l'air quand ça va éclater.
+oranger:Arbre aux fleurs blanches parfumées et aux fruits ronds et colorés.
+orchidée:Fleur exotique raffinée qui fleurit en pot.
+orme:Arbre décimé par une maladie hollandaise ; attendez-moi sous lui !
+ortie:Plante qui pique la peau ; il ne faut pas pousser mémé dedans.
+ouragan:Tempête tropicale très violente qui porte un prénom.
+palmeraie:Plantation de palmiers, célèbre à Marrakech.
+palmier:Arbre des plages au tronc nu et aux grandes feuilles ; je suis aussi un biscuit.
+pâquerette:Petite fleur blanche des pelouses ; être au ras des…, c'est être terre à terre.
+pâturage:Prairie où broutent les troupeaux.
+péninsule:Grande terre entourée d'eau de presque tous côtés.
+pépinière:Lieu où l'on cultive de jeunes arbres ; aussi un vivier de talents.
+pervenche:Fleur bleu violet ; c'était aussi le surnom des contractuelles parisiennes.
+pétale:Je compose la corolle d'une fleur.
+peuplier:Grand arbre élancé des bords de rivière.
+pissenlit:Je pousse dans les pelouses ; on mange les miens par la racine quand on est mort.
+piton:Sommet pointu d'une montagne ; je suis aussi un clou d'alpiniste.
+pivoine:Grosse fleur rose ; on devient rouge comme moi de honte.
+plage:Étendue de sable au bord de la mer.
+plaine:Grande étendue plate.
+platane:Arbre des places du Sud à l'écorce qui pèle ; rentrer dans le mien, c'est avoir un accident.
+plateau:Étendue élevée et plane ; je porte aussi les plats.
+pluie:Après moi vient le beau temps.
+pollen:Poussière jaune des fleurs qui fait éternuer.
+pommeraie:Verger planté de pommiers.
+pommier:Arbre fruitier normand ; un fruit tombé de mes branches inspira Newton.
+potager:Jardin où l'on cultive les légumes.
+prairie:Étendue d'herbe où paissent les vaches ; petite maison dans la…
+primevère:Première fleur jaune du printemps.
+printemps:Saison du renouveau, quand les bourgeons éclosent.
+quartz:Minéral transparent ; je bats la mesure dans les montres.
+racine:Partie cachée de la plante ; prendre les miennes, c'est s'installer.
+ravin:Gorge étroite et profonde.
+récif:Rocher à fleur d'eau dangereux pour les navires.
+renoncule:Fleur jaune des prés qu'on appelle bouton-d'or.
+rhododendron:Grand arbuste fleuri des montagnes acides.
+rivage:Bord de la mer ou d'un lac.
+rivière:Cours d'eau qui se jette dans un autre ; de diamants, je suis un collier.
+rocaille:Terrain de pierres où poussent les plantes de montagne.
+rocher:Gros bloc de pierre ; Sisyphe en poussait un.
+ronce:Arbuste épineux qui donne des mûres.
+roseau:Je plie mais ne romps pas ; Pascal m'a dit pensant.
+rosée:Gouttelettes du matin sur l'herbe.
+rosier:Arbuste dont les fleurs portent des épines.
+ruisseau:Petit cours d'eau ; les petits font les grandes rivières.
+sable:Grains fins des plages ; le marchand de… fait dormir.
+sapin:Conifère de Noël ; sentir le mien, c'est être près de la mort.
+sapinière:Forêt plantée de conifères de Noël.
+saule:Pleureur, je laisse tomber mes branches au bord de l'eau.
+savane:Grande plaine herbeuse d'Afrique où vivent lions et zèbres.
+sécheresse:Longue période sans pluie.
+séisme:Tremblement de terre.
+sentier:Petit chemin ; sortir des… battus, c'est innover.
+séquoia:Arbre géant de Californie.
+sève:Sang de l'arbre qui circule au printemps.
+silex:Pierre dure que l'on frappait pour faire du feu.
+sirocco:Vent chaud et sec venu du Sahara.
+soleil:Étoile qui nous éclaire ; rien de nouveau sous lui.
+solstice:Jour le plus long ou le plus court de l'année.
+sommet:Point le plus haut d'une montagne ; une réunion de chefs d'État aussi.
+souche:Base du tronc qui reste après l'abattage ; dormir comme moi.
+source:Endroit où jaillit l'eau ; cela coule de moi quand c'est évident.
+stalactite:Je pends du plafond de la grotte.
+stalagmite:Je monte du sol de la grotte.
+steppe:Grande plaine herbeuse et sèche d'Asie centrale.
+taillis:Bois de jeunes arbres serrés.
+tamaris:Arbuste aux fleurs roses qui supporte le sel des côtes.
+température:Elle se mesure en degrés ; prendre la mienne, c'est sonder l'opinion.
+tempête:Vent violent ; une dans un verre d'eau n'est pas grave.
+terreau:Mélange riche pour les semis ; aussi un milieu favorable à une idée.
+tige:Partie de la plante qui porte les feuilles et les fleurs.
+tilleul:Arbre dont les fleurs font une infusion apaisante.
+tonnerre:Bruit qui suit l'éclair ; du…, c'est formidable.
+tornade:Tourbillon de vent dévastateur en entonnoir.
+torrent:Cours d'eau de montagne rapide et violent.
+toundra:Plaine glacée sans arbres de l'Arctique.
+tourbière:Marais où se forme une terre combustible.
+tournesol:Je suis le soleil toute la journée ; Van Gogh m'a peint.
+tramontane:Vent froid du nord-ouest en Roussillon ; perdre la mienne, c'est perdre le nord.
+trèfle:À quatre feuilles, je porte bonheur ; je suis aussi une couleur de cartes.
+tremble:Peuplier dont les feuilles frémissent au moindre vent.
+troène:Arbuste des haies taillées.
+tronc:Corps de l'arbre ; je suis aussi la boîte à aumônes.
+tulipe:Fleur venue de Turquie qui fit la folie de la Hollande.
+vague:Je déferle sur la plage ; faire des…, c'est créer des remous.
+vallée:Creux entre deux montagnes, souvent traversé par une rivière.
+vallon:Petite vallée.
+vent:Être dans le mien, c'est être à la mode ; je souffle.
+verdure:Végétation verte et abondante.
+verger:Terrain planté d'arbres fruitiers.
+verglas:Pellicule de glace invisible sur la route.
+versant:Pente d'une montagne ; chaque chose a deux…
+vigne:Elle donne le raisin ; être dans les miennes, c'est être ivre.
+violette:Petite fleur timide et parfumée de Toulouse.
+volcan:Montagne qui crache du feu.
+zénith:Point le plus haut du ciel au-dessus de nos têtes ; c'est aussi l'apogée.

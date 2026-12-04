@@ -1,0 +1,14 @@
+{
+  "name": "mot-cache-mot-trouve",
+  "version": "1.0.0",
+  "description": "Mot Caché, Mot Trouvé — jeu de mots multijoueur en temps réel, en français",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "banque": "python3 banque/construire.py",
+    "test": "node tests/bareme.js && python3 tests/e2e.py"
+  },
+  "license": "MIT",
+  "dependencies": { "ws": "^8.23.1" },
+  "engines": { "node": ">=18" }
+}

@@ -1,0 +1,134 @@
+adversaire:Celui qu'on affronte sur le terrain.
+aïkido:Art martial japonais qui retourne la force de l'adversaire.
+alpinisme:Sport des sommets, cordée et piolet.
+arbitre:Je siffle les fautes ; libre, je décide.
+athlète:Sportif musclé et entraîné.
+athlétisme:Course, saut et lancer réunis au stade.
+aviron:Sport des barques effilées où l'on rame en cadence.
+badminton:Sport de raquette où l'on frappe un volant.
+balle:Petit projectile rond ; renvoyer la mienne, c'est répondre.
+baseball:Batte, gant et coup de circuit, sport national américain.
+basketball:Je me joue en dribblant vers un cercle suspendu ; Michael Jordan en fut le roi.
+basketteur:Grand joueur qui dunke au panier.
+biathlon:Ski de fond et tir à la carabine.
+billard:Queue et boules sur un tapis vert ; c'est du… quand c'est facile.
+bobsleigh:Engin qui dévale une piste de glace à plusieurs.
+bowling:Je fais tomber des quilles avec une grosse boule.
+boxe:Noble art des gants et du ring.
+canoë:Embarcation qu'on manie avec une pagaie simple.
+capoeira:Art martial brésilien dansé au son du berimbau.
+champion:Vainqueur du titre ; des…, chante Queen.
+championnat:Compétition qui désigne le meilleur de la saison.
+chronomètre:Je mesure le temps au centième de seconde.
+coéquipier:Partenaire de la même équipe.
+compétition:Épreuve où l'on se mesure aux autres.
+corner:Coup de pied de coin au football.
+coupe:Trophée en forme de vase ; du monde aussi.
+coureur:Je cours à pied ou à vélo ; de jupons aussi.
+course:Épreuve de vitesse ; faire les…, c'est acheter.
+crampon:Pointe sous la chaussure ; personne collante aussi.
+cricket:Sport anglais de batte et de guichets.
+crosse:Bâton du hockey ; chercher les miennes, c'est provoquer.
+curling:Pierres glissées sur la glace et balais frénétiques.
+cyclisme:Sport du Tour de France.
+cycliste:Je pédale dans le peloton.
+décathlon:Dix épreuves d'athlétisme.
+défaite:Échec d'une équipe.
+descente:Épreuve de ski la plus rapide ; de police aussi.
+disque:Je suis lancé en tournoyant ; vinyle aussi.
+dossard:Numéro accroché au dos du coureur.
+dribble:Je conduis le ballon en évitant l'adversaire.
+échauffement:Préparation des muscles avant l'effort.
+égalité:Match nul ; devise républicaine aussi.
+endurance:Capacité à tenir l'effort longtemps.
+entraîneur:Coach qui prépare l'équipe.
+équipe:Groupe de joueurs ; de France aussi.
+équitation:Sport à cheval.
+escalade:Grimper sur les parois ; montée de tension aussi.
+escrime:Sport du fleuret et de l'épée.
+essai:Au rugby, je vaux cinq points ; transformer le mien.
+étirement:Assouplissement après l'effort.
+finale:Dernier match pour le titre.
+football:Sport le plus populaire, joué au pied.
+footballeur:Joueur de ballon rond.
+footing:Course lente pour s'entretenir.
+frisbee:Disque volant qu'on lance sur la plage.
+golf:Dix-huit trous et un green ; je partage aussi mon nom avec une échancrure marine.
+grimpeur:Je monte les cols à vélo ou les falaises.
+gymnaste:Je fais des figures aux barres et à la poutre.
+gymnastique:Sport des agrès ; intellectuelle aussi.
+haltère:Barre et poids pour se muscler.
+haltérophilie:Sport où l'on soulève des barres très lourdes.
+handball:Sport collectif joué à la main avec un gardien.
+handballeur:Joueur qui tire au but avec la main.
+hockey:Crosse et palet sur la glace.
+javelot:Lance qu'on projette le plus loin possible.
+jogging:Course à pied tranquille ; survêtement aussi.
+jongleur:Je fais tourner les balles en l'air.
+judo:Voie de la souplesse, ceinture et kimono.
+judoka:Je porte le kimono et je fais des prises.
+karaté:Art martial des coups de poing et de pied.
+karting:Petites voitures de course sur circuit.
+kayak:Embarcation à pagaie double.
+lanceur:Celui qui envoie la balle au baseball ; fusée porteuse aussi.
+luge:Petit traîneau des pentes enneigées, assis ou couché.
+lutte:Combat au corps à corps ; gréco-romaine.
+maillot:Jaune pour le leader ; de bain pour nager.
+marathon:Quarante-deux kilomètres de course.
+match:Rencontre sportive ; il n'y a pas…, c'est évident.
+médaille:Or, argent ou bronze ; le revers de la mienne.
+mêlée:Regroupement au rugby ; rester au-dessus de la…
+motocross:Course de moto tout-terrain.
+musculation:Exercices pour gonfler les muscles.
+natation:Sport de la piscine.
+olympique:Qui concerne les Jeux ; en forme…
+pagaie:Rame courte, sans appui sur le bord, qu'on tient à deux mains dans un canoë.
+parachute:Je freine la chute en m'ouvrant ; doré, je suis une prime.
+parkour:Discipline urbaine où l'on saute d'obstacle en obstacle.
+patin:À glace ou à roulettes ; rouler le mien, c'est embrasser.
+patinage:Sport de glisse sur la glace, artistique ou de vitesse.
+peloton:Groupe des cyclistes ; d'exécution aussi.
+penalty:Tir au but face au gardien.
+pétanque:Boules et cochonnet, à l'ombre des platanes.
+pétanqueur:Je pointe ou je tire avec mes boules.
+planche:À voile ou de surf ; faire la…, c'est flotter.
+plongée:Exploration sous-marine avec bouteille.
+plongeon:Saut dans la piscine depuis une planche ou une plateforme.
+podium:Les trois premiers y montent.
+prolongation:Temps supplémentaire du match.
+rallye:Course automobile sur routes fermées.
+randonnée:Longue marche en montagne.
+raquette:Je frappe la balle ; à neige aussi.
+record:Meilleure performance jamais réalisée.
+relais:Course où l'on passe le témoin ; prendre le…
+remplaçant:Joueur sur le banc.
+revers:Coup de tennis ; défaite aussi.
+rugby:Ballon ovale, mêlée et essai.
+saut:En hauteur ou en longueur ; faire un…, c'est passer en vitesse.
+sauteur:Athlète des sautoirs, en hauteur ou à la perche.
+service:Mise en jeu au tennis ; rendre un… aussi.
+skateboard:Planche à roulettes.
+skieur:Je glisse sur la neige.
+slalom:Descente entre des piquets.
+smash:Coup puissant vers le bas au tennis ou au volley.
+snowboard:Surf des neiges.
+souplesse:Flexibilité du corps.
+sprint:Course courte à toute vitesse.
+squash:Raquette et balle contre un mur.
+stade:Lieu des grands matchs ; étape aussi.
+supporter:Fan qui encourage son équipe.
+surf:Glisse sur les vagues.
+surfeur:Je glisse sur la crête des vagues.
+taekwondo:Art martial coréen des coups de pied.
+tennis:Jeu, set et match.
+tennisman:Joueur de Roland-Garros.
+terrain:Lieu du jeu ; tâter le…, c'est sonder.
+tournoi:Compétition en plusieurs tours ; de chevaliers aussi.
+tremplin:Je propulse le skieur dans les airs ; aussi le premier pas vers le succès.
+triathlon:Natation, vélo et course à pied.
+triplé:Trois buts d'un même joueur ; trois bébés aussi.
+trophée:Coupe du vainqueur.
+victoire:Triomphe ; crier… trop tôt.
+voile:Je gonfle au vent du bateau ; mettre les miennes, c'est partir.
+volley:Sport où l'on passe un ballon par-dessus un filet sans le laisser tomber.
+yoga:Postures et respiration pour l'équilibre.

@@ -1,0 +1,128 @@
+aéroport:Je fais décoller et atterrir les voyageurs.
+aiguillage:Je change la voie du train ; erreur d'…, c'est une mauvaise orientation.
+aile:J'aide l'avion à voler ; voler de ses propres…
+amarre:Corde qui retient le bateau au quai.
+ambulance:Je fonce toutes sirènes hurlantes vers l'hôpital ; on ne tire pas sur moi.
+ancre:Je retiens le navire au fond ; lever la mienne, c'est partir.
+atterrissage:Retour au sol de l'avion.
+autobus:Grand véhicule urbain à arrêts réguliers.
+autocar:Grand véhicule de voyage entre les villes.
+autoroute:Grande route à péage ; de l'information aussi.
+avenue:Large rue bordée d'arbres ; les Champs-Élysées en sont une.
+avion:Il vole dans le ciel avec des passagers.
+bagage:Valise du voyageur ; plier le sien, c'est partir.
+barque:Petit bateau à rames ; mener la mienne, c'est diriger.
+bateau:Je flotte sur l'eau ; monter un…, c'est tromper.
+bicyclette:Je roule sur deux roues ; Montand chantait sur moi.
+bouée:Je flotte et je sauve ; de sauvetage aussi.
+boulevard:Large voie ; théâtre de…, c'est comique.
+cabine:D'avion, de bateau ou téléphonique.
+cale:Fond du navire ; sèche, je suis en réparation.
+camion:Poids lourd ; de pompiers.
+camionnette:Petit utilitaire de livraison.
+canal:Voie d'eau artificielle ; de Suez ; chaîne de télé.
+canot:Petite embarcation ; de sauvetage.
+capot:Je couvre le moteur de la voiture.
+caravane:Maison roulante tractée ; les chiens aboient, la… passe.
+carburant:Essence ou gazole qui fait rouler.
+cargo:Navire de marchandises.
+carrefour:Croisement de routes ; à la croisée des chemins.
+carrosse:Voiture de Cendrillon tirée par des chevaux.
+catamaran:Bateau à deux coques.
+chaloupe:Canot de secours d'un navire.
+chariot:Petit véhicule à roues pour les bagages ou les courses.
+cockpit:Poste de pilotage de l'avion.
+correspondance:Changement de train ou de métro ; aussi échange de lettres.
+croisière:Voyage d'agrément sur un paquebot ; vitesse de…
+décollage:Départ de l'avion ; aussi démarrage économique.
+destination:Lieu où l'on va.
+diesel:Moteur au gazole, du nom de son inventeur.
+dirigeable:Ballon allongé motorisé, comme le Zeppelin.
+draisienne:Ancêtre du vélo sans pédales, pour les petits.
+écluse:Je fais monter et descendre les péniches.
+embarcation:Tout petit bateau.
+embouteillage:Bouchon de voitures à l'heure de pointe.
+équipage:Personnel de bord d'un navire ou d'un avion.
+escale:Arrêt dans un port ou un aéroport.
+essence:Carburant de la voiture ; aussi le cœur d'une chose.
+ferry:Bateau qui transporte voitures et passagers.
+fourgon:Véhicule de transport ; blindé aussi.
+frein:Je ralentis ; ronger le sien, c'est s'impatienter.
+fuselage:Corps de l'avion.
+gare:Lieu où les trains s'arrêtent ; sans crier…
+gazole:Carburant des moteurs diesel.
+gondole:Bateau de Venise ; tête de…, en magasin.
+gouvernail:Je dirige le bateau ; tenir le mien.
+guidon:Je dirige le vélo ; avoir le nez dans le mien.
+hangar:Abri des avions.
+hélice:Je tourne pour propulser l'avion ou le bateau.
+hélicoptère:Je décolle à la verticale grâce à mes pales.
+hublot:Fenêtre ronde du bateau ou de l'avion.
+hydravion:Avion qui se pose sur l'eau.
+impasse:Rue sans issue ; situation bloquée.
+itinéraire:Chemin à suivre pour aller quelque part.
+jante:Cercle métallique de la roue.
+klaxon:Je fais pouet pouet quand on s'impatiente au volant.
+limousine:Longue voiture de luxe avec chauffeur.
+locomotive:Je tire le train ; meneur d'un groupe aussi.
+métro:Train souterrain des villes ; boulot, dodo.
+montgolfière:Ballon à air chaud inventé par deux frères.
+moto:Deux-roues motorisé.
+navette:Je fais l'aller-retour ; spatiale aussi.
+navire:Grand bateau de mer.
+paquebot:Grand navire de croisière ; le Titanic en était un.
+parking:Lieu où l'on gare sa voiture.
+passager:Voyageur ; clandestin aussi.
+passerelle:Petit pont pour piétons ; d'embarquement.
+péage:Barrière où l'on paie l'autoroute.
+pédale:Je fais avancer le vélo ; perdre les miennes, c'est s'embrouiller.
+péniche:Long bateau plat des canaux.
+permis:De conduire, je m'obtiens après l'examen.
+pétrolier:Navire qui transporte l'or noir.
+phare:Je guide les marins la nuit ; avant de la voiture aussi.
+piéton:Celui qui marche ; passage… .
+pirogue:Embarcation creusée dans un tronc.
+piste:De décollage ou de danse ; être sur la bonne…
+planeur:Avion sans moteur.
+pneu:Je chausse la roue ; crevé, je dégonfle.
+pompe:À essence ; à toute…, c'est très vite.
+port:Abri des bateaux ; arriver à bon…
+poupe:Arrière du navire ; avoir le vent en…, c'est réussir.
+proue:Avant du navire.
+quadricycle:Petit véhicule à quatre roues.
+quai:Bord de la gare ou du port.
+radeau:Plateforme flottante ; de la Méduse.
+rame:Aviron, ou train de métro ; ne pas en ficher une.
+réacteur:Moteur des avions de ligne ; nucléaire, je suis au cœur de la centrale.
+remorqueur:Bateau qui tire les navires dans le port.
+réservoir:Je contiens le carburant ; d'idées aussi.
+rétroviseur:Je montre ce qui se passe derrière.
+roue:Je tourne ; la cinquième, c'est être inutile.
+route:Voie de circulation ; faire fausse…
+ruelle:Petite rue étroite.
+scooter:Deux-roues à plancher plat.
+siège:Je permets de s'asseoir ; social, je suis l'adresse d'une société.
+signalisation:Panneaux et feux de la route.
+skate:Planche à roulettes.
+soute:Compartiment des bagages dans l'avion.
+station:De métro, de ski ou de service.
+taxi:Voiture avec chauffeur et compteur.
+terminus:Dernier arrêt de la ligne ; tout le monde descend.
+ticket:Petit billet de transport ; avoir un…, c'est plaire.
+tracteur:Engin agricole qui tire la charrue.
+train:À grande vitesse ; en…, c'est en cours.
+traîneau:Véhicule sur la neige tiré par des chiens ou des rennes.
+tramway:Train urbain sur rails dans les rues.
+traversée:Voyage d'une rive à l'autre ; du désert.
+trottoir:Bord surélevé de la rue pour les piétons.
+tunnel:Passage souterrain ; voir le bout du mien.
+turbine:Roue à aubes qui produit l'énergie.
+véhicule:Moyen de transport.
+vélo:Deux-roues à pédales.
+viaduc:Pont géant au-dessus d'une vallée ; celui de Millau.
+voilier:Bateau poussé par le vent.
+voiture:Automobile ; en… ! crie le contrôleur.
+voyage:Déplacement lointain ; forme la jeunesse.
+voyageur:Celui qui part loin.
+wagon:Voiture d'un train.
+yacht:Bateau de luxe des milliardaires.

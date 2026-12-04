@@ -1,0 +1,269 @@
+accordeur:Je tends l'oreille et les cordes pour que le piano chante juste.
+acteur:Je mens tous les soirs sur scène et l'on m'applaudit pour cela.
+agriculteur:Je laboure, je sème et je récolte ce qui finira dans ton assiette.
+aiguilleur:Dans le ciel ou sur les rails, je dirige le trafic pour éviter les collisions.
+ambassadeur:Je représente mon pays à l'étranger depuis une résidence officielle.
+ambulancier:Sirène hurlante, je transporte les blessés vers l'hôpital.
+amiral:Je commande une flotte entière depuis la passerelle.
+animateur:Je mets l'ambiance au club de vacances ou à la radio.
+antiquaire:Je vends des meubles anciens au prix de leur histoire.
+apiculteur:Voilé et enfumoir à la main, je récolte le travail des butineuses.
+apprenti:Je débute dans le métier aux côtés d'un maître ; un sorcier de Goethe fit déborder les balais.
+arboriculteur:Je soigne les vergers et je taille les arbres fruitiers.
+archéologue:Je fouille la terre à la petite brosse pour retrouver le passé.
+architecte:Je dessine les maisons avant qu'elles ne sortent de terre.
+armateur:Je possède des navires et je les équipe pour le commerce.
+artisan:Je travaille de mes mains : je suis… de mon propre malheur, dit-on.
+assureur:Je te protège contre les coups du sort moyennant une prime.
+astronaute:Je flotte en apesanteur à bord d'une station spatiale.
+astronome:Je passe mes nuits l'œil collé au télescope.
+auditeur:J'écoute la radio, ou je vérifie les comptes d'une entreprise.
+aviateur:Pilote des débuts, Saint-Exupéry en était un.
+bagagiste:Je charge les valises dans la soute de l'avion.
+banquier:Je prête de l'argent… quand on n'en a pas besoin, dit la blague.
+barman:Je secoue les cocktails derrière le comptoir.
+batelier:Je conduis une embarcation sur les fleuves et canaux.
+berger:Je garde les moutons avec mon chien ; mon étoile est Vénus.
+bibliothécaire:Je range les livres et je chuchote « silence ».
+bijoutier:Je vends bagues et colliers derrière une vitrine blindée.
+biologiste:J'étudie le vivant au microscope.
+blanchisseur:Je lave et repasse le linge des autres.
+boucher:Je découpe la viande avec mon grand couteau et mon tablier rayé.
+boulanger:Je me lève à quatre heures pour pétrir la pâte.
+boxeur:Je monte sur le ring avec des gants pour frapper.
+brancardier:Je porte les malades sur une civière dans l'hôpital.
+brasseur:Je fais fermenter l'orge et le houblon.
+brocanteur:Je chine des objets d'occasion dans les vide-greniers.
+bûcheron:Je abats les arbres à la hache dans la forêt.
+caissier:Je scanne tes articles et je rends la monnaie.
+cameraman:Je filme les reportages, l'œil collé à l'objectif.
+cantonnier:J'entretiens les routes et les fossés.
+capitaine:Je suis le dernier à quitter le navire.
+caricaturiste:Je grossis les nez et les défauts des célébrités au crayon.
+carreleur:Je pose les faïences du sol et de la salle de bains et je fais les joints.
+carrossier:Je redresse la tôle froissée des voitures accidentées.
+cartographe:Je dessine les cartes du monde.
+chanteur:Je donne de la voix sur scène ; en Italie, je suis de charme.
+charcutier:Je prépare jambons, pâtés et saucissons.
+charpentier:J'assemble les poutres de la toiture ; Joseph l'était.
+chauffeur:Je conduis le véhicule des autres.
+chercheur:Je fouille l'inconnu au laboratoire ; d'or, je creuse les rivières.
+chimiste:Je mélange des molécules dans des éprouvettes.
+chirurgien:J'opère au bistouri, masqué et ganté.
+chocolatier:Je tempère le cacao et je moule les œufs de Pâques.
+chorégraphe:J'invente les pas des danseurs.
+cinéaste:Je dis « Moteur ! Action ! » sur un plateau.
+clown:Nez rouge et grandes chaussures, je fais rire les enfants au cirque.
+coach:J'entraîne les sportifs ou les cadres stressés.
+coiffeur:Je manie ciseaux et séchoir ; on me raconte sa vie.
+commandant:Je dirige un bataillon ou je pilote un avion de ligne.
+commerçant:Je tiens boutique et j'accueille les clients.
+compositeur:J'écris la musique sur des portées.
+comptable:Je fais les bilans et je vérifie que tout est juste au centime.
+conducteur:Je tiens le volant, ou je mène les travaux sur le chantier.
+consultant:On me paie cher pour donner des conseils.
+contrôleur:Je vérifie les billets dans le train.
+convoyeur:Je transporte des fonds dans un camion blindé.
+cordonnier:Le plus mal chaussé de tous, dit-on ; je ressemelle les chaussures.
+coursier:Je livre plis et colis à toute vitesse à vélo ou à moto.
+couturier:Je dessine et je coupe les robes de haute mode.
+couvreur:Je travaille sur les toits et pose les tuiles.
+crêpier:Je fais sauter les galettes sur une bilig.
+croupier:Je lance la bille à la roulette et je dis « rien ne va plus ».
+cuisinier:Je mitonne des plats derrière les fourneaux.
+danseur:J'enchaîne les entrechats sur scène.
+déménageur:Je porte les cartons et les armoires d'une maison à l'autre.
+dentiste:J'ai la roulette qui fait peur.
+député:Je siège à l'Assemblée et je vote les lois.
+designer:Je dessine les formes des objets du quotidien.
+dessinateur:Je crayonne des bandes en cases et bulles, ou des plans industriels.
+détective:Je mène l'enquête en imperméable, loupe à la main.
+diététicien:Je compose des menus équilibrés.
+diplomate:Je négocie avec tact entre les nations.
+directeur:Je dirige l'école, l'entreprise ou l'usine.
+docker:Je charge et décharge les navires dans le port.
+douanier:Je contrôle les marchandises à la frontière.
+dramaturge:J'écris des pièces de théâtre.
+ébéniste:Je fabrique des meubles en bois précieux.
+éboueur:Je ramasse les poubelles au petit matin.
+économiste:J'analyse la croissance, l'inflation et le chômage.
+écrivain:J'écris des livres ; Victor Hugo en était un.
+éditeur:Je publie les livres des auteurs.
+électricien:Je tire les câbles et je pose les prises.
+électronicien:Je soude des composants sur des circuits imprimés.
+éleveur:Je fais naître et grandir des animaux.
+encadreur:J'entoure les tableaux et les photos de baguettes.
+enseignant:Je transmets le savoir à mes élèves.
+entrepreneur:Je crée et dirige une société en prenant des risques.
+épicier:Je tiens une boutique d'alimentation du coin.
+esthéticienne:Je fais les soins du visage et les épilations.
+explorateur:Je pars à la découverte de terres inconnues.
+fabricant:Je produis des objets en série.
+facteur:Je distribue le courrier ; je sonne toujours deux fois dans un film.
+fermier:Je cultive la terre et j'élève des animaux.
+fleuriste:Je compose des bouquets de roses et de tulipes.
+forgeron:Je bats le fer tant qu'il est chaud sur l'enclume.
+fromager:J'affine les camemberts et les comtés.
+garagiste:Je répare les voitures dans mon atelier.
+gardien:Je surveille un immeuble, un musée ou un but.
+gendarme:Je porte le képi et je fais des contrôles routiers.
+général:Je porte des étoiles et je commande l'armée.
+géologue:J'étudie les roches et les couches de la Terre.
+géomètre:Je mesure les terrains et trace les limites.
+glacier:Je fabrique les sorbets ; je suis aussi une rivière gelée.
+graphiste:Je crée des logos et des affiches.
+grutier:Je manœuvre la grue haut perché sur le chantier.
+guichetier:Je vends les billets derrière une vitre.
+guide:Je fais visiter les musées avec un parapluie levé.
+herboriste:Je vends des plantes médicinales.
+historien:J'étudie le passé à travers les archives.
+horloger:Je répare les montres et les pendules.
+hôtelier:Je tiens un établissement où l'on passe la nuit.
+hôtesse:De l'air, je sers à bord de l'avion.
+huissier:Je viens saisir les biens des mauvais payeurs.
+illustrateur:Je dessine les images des livres pour enfants.
+imprimeur:Je fais tourner les rotatives.
+infirmier:Je fais les piqûres et les pansements à l'hôpital.
+informaticien:Je code et je répare les ordinateurs.
+ingénieur:Je conçois des machines, des ponts et des systèmes.
+inspecteur:Je mène l'enquête à la police ou je contrôle les écoles.
+instituteur:J'apprends à lire et à compter aux petits.
+interprète:Je traduis à l'oral en direct ; au théâtre, je joue un rôle.
+jardinier:Je taille les haies et j'arrose les massifs.
+joaillier:Je sertis des pierres précieuses dans des bijoux d'exception.
+jockey:Je monte les chevaux de course, petit et léger.
+journalier:Ouvrier agricole payé au jour le jour.
+journaliste:Je rapporte l'actualité à la radio ou dans la presse.
+juge:Je tranche au tribunal ; je ne peux être… et partie.
+juriste:Je connais le droit sur le bout des doigts.
+libraire:Je vends et je conseille des livres.
+lieutenant:Officier sous le capitaine, je tiens lieu du chef.
+livreur:J'apporte les pizzas et les colis à domicile.
+luthier:Je fabrique des violons et des guitares.
+maçon:J'élève des murs de briques et de ciment.
+magasinier:Je gère les stocks dans l'entrepôt.
+magicien:Je sors un lapin de mon chapeau.
+maire:Je ceins l'écharpe tricolore et je célèbre les mariages.
+majordome:Je dirige le personnel d'une grande maison.
+mannequin:Je défile sur les podiums ; en plastique, je suis en vitrine.
+maraîcher:Je cultive des légumes que je vends au marché.
+marchand:Je vends sur les foires ; de sable, j'endors les enfants.
+maréchal:Ferrant, je chausse les chevaux ; militaire, je porte le bâton.
+marin:Je navigue sur les mers ; d'eau douce, je ne vaux pas grand-chose.
+masseur:Je détends les muscles du bout des doigts.
+matelot:Simple marin du bord, je fais le quart.
+mécanicien:Je répare les moteurs, les mains pleines de cambouis.
+médecin:J'ausculte avec mon stéthoscope ; j'ai fait le serment d'Hippocrate.
+menuisier:Je travaille le bois pour faire portes et fenêtres.
+météorologue:J'annonce le temps qu'il fera demain.
+meunier:Je moulais le grain ; tu dors, mon moulin tourne trop vite.
+militaire:Je porte l'uniforme et je défends la nation.
+mineur:Je descends au fond de la mine ; je suis aussi quelqu'un qui n'a pas dix-huit ans.
+ministre:Je siège au gouvernement à la tête d'un portefeuille.
+modiste:Je fabrique des chapeaux de dame.
+moniteur:J'enseigne le ski ou la conduite ; je suis aussi un écran.
+musicien:Je joue d'un instrument dans l'orchestre.
+nageur:Je fends l'eau en crawl dans la piscine.
+navigateur:Je traverse l'océan en solitaire ; je suis aussi un logiciel pour le web.
+notaire:J'établis les actes de vente et les testaments.
+nourrice:Je garde les enfants des autres ; on m'appelle aussi assistante maternelle.
+océanographe:J'étudie les profondeurs marines.
+opérateur:Je manipule une machine ou une caméra.
+opticien:Je vends les lunettes et j'ajuste les verres.
+orfèvre:Je travaille l'or et l'argent ; je suis… en la matière quand je m'y connais.
+orthophoniste:J'aide les enfants à mieux parler et à lire.
+ostéopathe:Je fais craquer le dos et je remets le corps en place.
+ouvrier:Je travaille à l'usine ; la première heure me vaut d'être reconnu.
+palefrenier:Je soigne les chevaux à l'écurie.
+parfumeur:Je compose des senteurs ; on m'appelle un nez.
+pasteur:Je prêche au temple protestant ; Louis inventa un vaccin.
+pâtissier:Je fais des éclairs et des mille-feuilles.
+paysagiste:Je dessine les jardins et les parcs.
+paysan:Je travaille la terre depuis des générations.
+pêcheur:Je jette mes filets en mer ou ma ligne dans la rivière.
+pédiatre:Médecin des enfants, je soigne les otites.
+peintre:Je manie les pinceaux, en bâtiment ou en artiste.
+pharmacien:Je délivre les médicaments sous une croix verte.
+philosophe:Je me demande ce qu'est la vérité, comme Socrate.
+photographe:Je dis « Souriez ! » avant de déclencher.
+physicien:J'étudie la matière, l'énergie et la gravité.
+pianiste:Je joue sur un clavier noir et blanc.
+pilote:Je tiens les commandes de l'avion ou de la voiture de course.
+pisteur:Je sécurise et balise les descentes de ski.
+plâtrier:Je pose les cloisons et je lisse les murs.
+plombier:Je répare les fuites et les tuyaux.
+plongeur:Je descends sous l'eau ; au restaurant, je fais la vaisselle.
+podologue:Je soigne les pieds.
+poète:J'écris des vers ; on dit que je suis dans la lune.
+poissonnier:Je vends la marée fraîche sur un étal de glace.
+policier:Je fais respecter la loi ; on m'appelle aussi flic.
+pompier:J'éteins les incendies et je fais un calendrier en fin d'année.
+pompiste:Je sers l'essence à la station.
+portier:J'ouvre la porte de l'hôtel en livrée.
+potier:Je façonne la terre sur un tour.
+préparateur:En pharmacie, je fais les mélanges sous l'œil du titulaire ; ou j'assemble les commandes de l'entrepôt.
+présentateur:J'apparais à vingt heures pour annoncer les nouvelles du jour.
+producteur:Je finance les films, ou je cultive ce qu'on vend au marché.
+professeur:J'enseigne au lycée ou à l'université.
+programmeur:J'écris du code pour les logiciels.
+proviseur:Je dirige un lycée.
+psychologue:J'écoute et j'aide à comprendre les émotions.
+puériculteur:Je m'occupe des tout-petits en crèche.
+quincaillier:Je vends vis, clous et outils.
+radiologue:Je lis les images des os et des organes.
+ramoneur:Je nettoie les cheminées, noir de suie, et je porte bonheur.
+réalisateur:Je dirige le tournage du film.
+réceptionniste:J'accueille les clients à l'hôtel et je donne les clés.
+rédacteur:J'écris des articles ; en chef, je dirige le journal.
+régisseur:J'organise tout en coulisses au théâtre.
+relieur:J'assemble et recouvre les pages des livres.
+rémouleur:J'aiguisais les couteaux dans les rues avec ma meule.
+reporter:Je pars sur le terrain chercher l'information, comme Tintin.
+restaurateur:Je tiens une table où l'on dîne, ou je redonne vie aux tableaux anciens.
+romancier:J'écris des récits de fiction de plusieurs centaines de pages.
+routier:Je conduis un poids lourd sur les grandes routes.
+sapeur:Pompier de Paris, ou soldat du génie.
+sauveteur:Je ramène les nageurs en difficulté au rivage.
+scaphandrier:Je travaille sous l'eau dans un lourd costume à casque.
+scénariste:J'écris l'histoire des films et des séries.
+secrétaire:Je gère l'agenda et le courrier ; je suis aussi un meuble.
+sénateur:Je siège au palais du Luxembourg ; on dit que je suis lent.
+sergent:Sous-officier, je commande une petite troupe.
+serrurier:J'ouvre les portes quand on a perdu ses clés.
+serveur:J'apporte les plats à table ; je suis aussi un ordinateur central.
+sociologue:J'étudie le comportement des groupes humains.
+soldat:Je porte l'uniforme ; de plomb, je suis un jouet.
+sommelier:Je conseille les vins au restaurant.
+sondeur:Je mesure l'opinion avant les élections.
+soudeur:J'assemble le métal au chalumeau, masque sur le visage.
+stagiaire:Je fais le café et j'apprends le métier pendant quelques mois.
+standardiste:Je réponds au téléphone et je transfère les appels.
+steward:Je sers les passagers dans l'avion.
+styliste:Je crée des collections de vêtements.
+surveillant:Je garde un œil sur les élèves dans la cour.
+tailleur:Je fais des costumes sur mesure ; je suis aussi un ensemble pour dame.
+tanneur:Je transforme les peaux en cuir.
+tapissier:Je recouvre les fauteuils de tissu.
+taxidermiste:J'empaille les animaux.
+technicien:Je règle les appareils et les installations.
+teinturier:Je nettoie et je teins les vêtements.
+terrassier:Je creuse et je remue la terre sur les chantiers.
+tisserand:Je fais naître l'étoffe sur un métier à navette.
+toiletteur:Je lave et je coupe les poils des chiens.
+torero:J'affronte le taureau dans l'arène, cape à la main.
+trader:J'achète et je vends en bourse à la vitesse de l'éclair.
+traducteur:Je fais passer un texte d'une langue à une autre.
+traiteur:Je prépare des plats pour les réceptions.
+tuteur:Je guide un élève ; je soutiens aussi une jeune plante.
+urbaniste:Je dessine l'aménagement des villes.
+vacher:Je garde les bovins dans les alpages.
+vannier:Je tresse l'osier pour faire des paniers.
+vendeur:Je conseille et je vends en magasin.
+vétérinaire:Je soigne les animaux.
+vigneron:Je cultive les ceps et je fais mon vin.
+viticulteur:Je cultive le raisin pour le vin.
+vitrier:Je remplace les carreaux cassés.
+voiturier:Je gare les automobiles des clients devant l'hôtel.
+webmestre:Je gère et je mets à jour un site internet.
+zoologiste:J'étudie les animaux.
+zoothérapeute:Je soigne les personnes avec l'aide d'animaux.

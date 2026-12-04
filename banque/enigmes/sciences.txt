@@ -1,0 +1,291 @@
+abscisse:Sur un graphique, je donne la position horizontale d'un point.
+accélération:Ce que ressent le passager quand l'avion décolle : la vitesse qui augmente.
+acide:Citron ou vinaigre, j'ai un pH inférieur à sept.
+addition:Opération du signe plus ; au restaurant, on me demande à la fin.
+adrénaline:Hormone de la peur et des sensations fortes.
+algèbre:Branche des maths où les lettres remplacent les nombres ; c'est de l'… pour qui ne comprend rien.
+algorithme:Suite d'instructions qui décide de ce que tu vois sur les réseaux.
+allergie:Réaction du corps au pollen ou aux arachides.
+alliage:Mélange de métaux ; le bronze en est un.
+aluminium:Métal léger des canettes et du papier de cuisine.
+ampère:Unité d'intensité du courant électrique.
+amplitude:Hauteur d'une onde, ou écart entre deux extrêmes.
+anatomie:Étude de la structure du corps ; elle se dévoile en planches.
+angle:Droit, aigu ou obtus, je me mesure en degrés.
+antibiotique:Ce n'est pas automatique, disait une campagne ; je tue les bactéries.
+anticorps:Soldat du sang qui reconnaît les intrus.
+aorte:La plus grosse artère, qui part du cœur.
+apesanteur:État des astronautes qui flottent.
+arithmétique:Science des nombres et des opérations de base.
+artère:Vaisseau qui part du cœur ; grande rue d'une ville aussi.
+astéroïde:Gros rocher spatial ; le Petit Prince habitait le B 612.
+astronomie:Science des astres et des étoiles.
+astrophysique:Science de la physique des étoiles et des galaxies.
+atmosphère:Couche d'air qui entoure la Terre ; ambiance aussi.
+atome:Plus petite partie d'un élément ; avoir des… crochus, c'est s'entendre.
+azote:Gaz qui forme près de quatre cinquièmes de l'air.
+bacille:Bactérie en forme de bâtonnet ; celui de Koch cause la tuberculose.
+bactérie:Organisme d'une seule cellule, parfois utile, parfois pathogène.
+binaire:Langage des ordinateurs fait de zéros et de uns.
+biologie:Science du vivant.
+biosphère:Partie de la planète où la vie existe.
+bissectrice:Droite qui coupe un angle en deux parts égales.
+boson:Particule ; celui de Higgs a valu un prix Nobel.
+calcium:Minéral du lait qui solidifie les os.
+calcul:Opération de mathématiques ; rénal, je suis une pierre douloureuse.
+calorie:Unité d'énergie que l'on compte en faisant un régime.
+capteur:Je détecte la lumière, la chaleur ou le mouvement.
+carbone:Élément de la vie ; diamant ou graphite selon mon arrangement.
+cartilage:Tissu souple du nez et des oreilles.
+catalyseur:J'accélère une réaction sans y participer ; pot de voiture aussi.
+cellule:Brique de base du vivant ; de prison aussi.
+centrifuge:Force qui pousse vers l'extérieur dans un manège.
+cercle:Rond parfait ; vicieux quand on tourne en rond.
+cerveau:Organe de la pensée ; je suis aussi le chef d'une bande.
+chimie:Science des transformations de la matière ; il y a de la… entre deux amoureux.
+chlorophylle:Pigment vert des feuilles qui capte la lumière.
+cholestérol:Graisse du sang, bonne ou mauvaise.
+chromosome:Bâtonnet d'ADN ; nous en avons vingt-trois paires.
+cinétique:Énergie liée au mouvement.
+circonférence:Tour complet d'un cercle.
+circuit:Chemin parcouru par le courant ; ou piste de course.
+clonage:Copie génétique ; la brebis Dolly en est née.
+code:Génétique ou de la route ; secret aussi.
+coefficient:Nombre qui multiplie ; au bac, je pèse plus ou moins.
+combustion:Réaction du feu qui consomme de l'oxygène.
+condensation:Buée sur la vitre froide.
+constellation:Groupe d'étoiles qui dessine une figure, comme la Grande Ourse.
+coordonnée:Je situe un point ; donne-moi les tiennes pour te joindre.
+cortex:Couche extérieure du cerveau.
+cosmos:L'univers tout entier.
+courbe:Ligne qui n'est pas droite ; de croissance.
+cratère:Bouche du volcan ou trou laissé par une météorite.
+cube:Solide à six faces carrées ; un dé en est un.
+cuivre:Métal rouge des fils électriques et des casseroles.
+cylindre:Forme d'une boîte de conserve ; je suis aussi dans le moteur.
+décibel:Unité du bruit.
+décimal:Système de numération à base dix.
+degré:Unité de température ou d'angle ; au premier, c'est sans recul.
+dénominateur:Nombre sous la barre d'une fraction ; plus petit commun.
+densité:Masse par volume ; ce qui fait couler ou flotter.
+diagramme:Représentation graphique en barres ou en camembert.
+diamètre:Droite qui traverse le cercle en son centre.
+diaphragme:Muscle de la respiration ; je règle aussi la lumière de l'objectif.
+digestion:Transformation des aliments dans l'estomac.
+dilatation:Augmentation de volume avec la chaleur.
+dioxyde:Molécule ; de carbone, je réchauffe le climat.
+distillation:Procédé de l'alambic qui fait l'alcool.
+division:Partage en parts égales ; je sépare aussi les esprits.
+éclipse:La Lune cache le Soleil ; faire une…, c'est disparaître.
+écologie:Science des milieux et de la protection de la planète.
+électrode:Borne d'entrée ou de sortie du courant.
+électron:Particule négative qui tourne autour du noyau ; libre, je suis indépendant.
+élément:Case du tableau de Mendeleïev ; être dans son…, c'est être à l'aise.
+ellipse:Ovale des orbites ; je suis aussi un sous-entendu.
+embryon:Premier stade de développement d'un être.
+énergie:Elle ne se perd pas, elle se transforme ; renouvelable.
+engrenage:Roues dentées qui s'entraînent ; mettre le doigt dedans.
+enzyme:Protéine qui accélère les réactions du corps.
+épiderme:Couche supérieure de la peau ; avoir… sensible, c'est être susceptible.
+éprouvette:Tube de verre du laboratoire ; bébé… .
+équateur:Ligne qui coupe la Terre en deux hémisphères ; un pays aussi.
+équation:Égalité à résoudre avec une inconnue.
+érosion:Usure lente des roches par l'eau et le vent.
+espace:Vide entre les étoiles ; touche du clavier aussi.
+espèce:Groupe d'êtres qui peuvent se reproduire entre eux ; payer en… .
+estomac:Poche de la digestion ; avoir du…, c'est avoir de l'audace.
+évaporation:Passage de l'eau liquide à la vapeur.
+évolution:Théorie de Darwin ; changement progressif.
+expérience:Essai scientifique ; on dit qu'elle est la somme de nos erreurs.
+exposant:Petit chiffre en haut qui indique une puissance ; marchand d'un stand au salon aussi.
+fémur:Os de la cuisse, le plus long du corps.
+fibre:Filament ; optique, je transporte internet.
+fission:Rupture du noyau de l'atome dans les centrales.
+fluor:Élément qui protège l'émail des dents.
+force:Elle se mesure en newtons ; que la mienne soit avec toi.
+formule:Écriture chimique comme H2O ; je suis aussi une recette magique.
+fossile:Trace d'un être ancien dans la pierre ; vieux ringard aussi.
+fraction:Partie d'un tout ; trois quarts en est une.
+fréquence:Nombre de vibrations par seconde ; station de radio.
+fusée:Engin qui décolle vers l'espace ; aussi feu d'artifice.
+fusion:Passage du solide au liquide ; union d'entreprises.
+galaxie:Notre Voie lactée en est une.
+gène:Morceau d'ADN qui transmet un caractère héréditaire.
+génétique:Science de l'hérédité et de l'ADN.
+géographie:Étude des territoires, des cartes et des reliefs.
+géométrie:Science des figures et des formes ; à variable.
+glande:Organe qui produit des sécrétions ; on dit aussi paresser.
+globule:Rouge ou blanc, je circule dans le sang.
+glucide:Sucre, carburant rapide du corps.
+gramme:Millième de kilo ; pas un… de bon sens.
+graphique:Représentation visuelle de données.
+gravité:Force qui fait tomber les pommes ; sérieux aussi.
+hélium:Gaz léger des ballons qui rend la voix aiguë.
+hémisphère:Moitié de la Terre ou du cerveau.
+hertz:Unité de fréquence, nom d'un physicien allemand.
+hexagone:Figure à six côtés ; la France en a la forme.
+hormone:Messager chimique du corps ; de croissance.
+hydrogène:Premier élément du tableau périodique.
+hypoténuse:Côté opposé à l'angle droit, chère à Pythagore.
+hypothalamus:Petite zone du cerveau qui règle la faim et la température.
+hypothèse:Supposition à vérifier.
+immunité:Défense du corps ; parlementaire, je protège les élus.
+inertie:Tendance à rester immobile ; mollesse.
+infini:Sans fin ; symbolisé par un huit couché.
+infrarouge:Rayon invisible de la chaleur, sous le rouge.
+insuline:Hormone qui régule le sucre dans le sang.
+intestin:Long tube de la digestion ; grêle ou gros.
+isolant:Je bloque la chaleur ou le courant.
+isotope:Variante d'un élément avec un nombre différent de neutrons.
+joule:Unité d'énergie.
+kelvin:Échelle de température qui part du zéro absolu.
+kilogramme:Mille grammes ; un étalon en platine iridié a longtemps été ma référence.
+kilomètre:Mille mètres ; au compteur, j'avale la route.
+laboratoire:Lieu des expériences ; blouses blanches et éprouvettes.
+larynx:Organe de la voix dans la gorge.
+laser:Rayon de lumière concentré qui découpe ou lit les disques.
+latitude:Distance à l'équateur ; marge de liberté aussi.
+levier:Archimède voulait soulever le monde avec moi.
+lipide:Graisse, réserve d'énergie du corps.
+liquide:État de l'eau ; payer en…, c'est payer en espèces.
+logarithme:Fonction inverse de l'exponentielle, chère aux tables d'autrefois.
+longitude:Position est-ouest par rapport à Greenwich.
+losange:Quadrilatère aux quatre côtés égaux.
+lumière:Elle voyage à trois cent mille kilomètres par seconde ; faire la…, c'est éclaircir.
+lymphe:Liquide clair qui circule dans les ganglions.
+magnétisme:Force des aimants ; charme irrésistible aussi.
+magnitude:Mesure de la force d'un séisme ou de l'éclat d'une étoile.
+manomètre:J'indique la pression des pneus.
+masse:Quantité de matière ; outil lourd aussi.
+matière:Ce qui compose les objets ; grise, je pense.
+médiane:Valeur du milieu d'une série ; droite d'un triangle aussi.
+membrane:Fine enveloppe de la cellule.
+mercure:Métal liquide des vieux thermomètres ; planète la plus proche du Soleil.
+mesure:Unité de grandeur ; outre…, c'est excessif.
+métabolisme:Ensemble des réactions qui brûlent l'énergie dans le corps.
+métal:Fer, or ou cuivre ; lourd, je suis un genre de rock.
+métamorphose:Transformation de la chenille en papillon ; Kafka en fit un récit.
+météorite:Pierre tombée du ciel.
+microbe:Minuscule organisme invisible à l'œil nu ; petit enfant aussi.
+microscope:Je grossis l'infiniment petit.
+microscopique:Si petit qu'on ne le voit qu'avec un instrument.
+millimètre:Une graduation de la règle ; au… près, c'est très précis.
+minéral:Je ne suis ni animal ni végétal ; eau… .
+molécule:Assemblage d'atomes ; H2O en est une.
+moteur:Je fais avancer la voiture ; c'est aussi le mot que crie le réalisateur avant « action ».
+moyenne:Somme divisée par le nombre ; avoir la mienne, c'est réussir.
+multiplication:Opération du signe fois ; des pains miraculeuse.
+muscle:Je me contracte pour bouger ; le biceps en est un.
+mutation:Changement de l'ADN ; aussi changement de poste.
+nanomètre:Milliardième de mètre.
+nébuleuse:Nuage de gaz et de poussières dans l'espace ; idée floue aussi.
+néon:Gaz des enseignes lumineuses.
+neurone:Cellule nerveuse du cerveau.
+neutron:Particule sans charge du noyau atomique.
+nombre:Premier, entier ou décimal ; en…, c'est en grande quantité.
+noyau:Centre de l'atome ou de la cellule ; d'olive aussi.
+numérateur:Nombre au-dessus de la barre d'une fraction.
+nutriment:Substance nourrissante absorbée par le corps.
+observation:Regarder attentivement ; en…, on surveille le malade.
+octogone:Figure à huit côtés ; cage de combat aussi.
+optique:Science de la lumière et de la vision ; point de vue.
+orbite:Trajectoire d'un satellite ; creux de l'œil aussi.
+ordonnée:Position verticale d'un point sur un graphique.
+organe:Cœur ou foie ; je suis aussi un journal officiel.
+organisme:Être vivant ; établissement officiel aussi.
+osmose:Passage de l'eau à travers une membrane ; parfaite entente.
+ovale:Forme d'œuf ; le bureau du président américain.
+oxygène:Gaz vital de l'air ; bouffée d'…
+ozone:Couche qui nous protège des ultraviolets.
+pancréas:Glande qui produit l'insuline.
+parabole:Courbe de la trajectoire ; antenne et récit biblique aussi.
+parallèle:Droites qui ne se croisent jamais.
+particule:Minuscule morceau de matière ; nom à…, c'est noble.
+pentagone:Figure à cinq côtés ; siège de la défense américaine.
+périmètre:Contour d'une figure ; zone de sécurité.
+pesanteur:Force qui attire vers le sol.
+pétrole:Or noir extrait des puits.
+photon:Grain de lumière.
+photosynthèse:Les plantes fabriquent du sucre avec la lumière.
+physique:Science de la matière ; avoir un beau…, c'est être bien fait.
+pigment:Substance qui colore la peau ou la peinture.
+pile:Je fournis l'électricité ; face ou… ?
+pipette:Petit tube pour prélever des gouttes ; ça ne vaut pas…
+planète:Je tourne autour d'une étoile ; la Terre en est une.
+plasma:Partie liquide du sang ; quatrième état de la matière.
+plomb:Métal lourd ; péter les miens, c'est perdre son calme.
+polygone:Figure fermée à plusieurs côtés ; de tir aussi.
+polymère:Grande molécule à chaînes répétées, comme le plastique.
+potassium:Élément de la banane, symbole K.
+poumon:Organe qui respire ; l'Amazonie est celui de la planète.
+pourcentage:Proportion sur cent.
+prédateur:Je chasse d'autres animaux pour me nourrir.
+pression:Force sur une surface ; mettre la mienne, c'est stresser ; à la… au bar.
+prisme:Je décompose la lumière en arc-en-ciel.
+probabilité:Chance qu'un événement se produise.
+protéine:Nutriment des muscles, dans la viande et les œufs.
+proton:Particule positive du noyau.
+puissance:Force ; deux au cube en est une.
+pulsation:Battement du cœur.
+pyramide:Tombeau des pharaons ; des âges aussi.
+quadrilatère:Figure à quatre côtés.
+quantique:Physique de l'infiniment petit, chat de Schrödinger.
+quotient:Résultat d'une division ; intellectuel aussi.
+radar:Je détecte la vitesse ; marcher au…, c'est être en pilote automatique.
+radiation:Rayonnement ; exclusion d'une liste aussi.
+radius:Os de l'avant-bras, côté pouce.
+rayon:De soleil ou de cercle ; ce n'est pas mon… quand ça ne me concerne pas.
+réaction:Réponse à une action ; chimique aussi.
+rectangle:Quadrilatère à quatre angles droits.
+réfraction:Déviation de la lumière qui casse le bâton dans l'eau.
+résistance:Opposition au courant ; aussi les héros de l'Occupation.
+respiration:Inspirer, expirer.
+rétine:Fond de l'œil où se forment les images.
+robot:Machine automatique ; portrait-… .
+rotation:Mouvement de la Terre sur elle-même.
+rotule:Os du genou ; être sur les miennes, c'est être épuisé.
+salive:Liquide de la bouche ; perdre la sienne, c'est parler en vain.
+sang:Liquide rouge des veines ; se faire du mauvais…, c'est s'inquiéter.
+satellite:La Lune en est un ; je relaie la télé.
+sédiment:Dépôt au fond de l'eau.
+silicium:Élément des puces électroniques et du sable.
+sodium:Moitié du sel de table.
+solide:État de la glace ; robuste aussi.
+soluté:Ce qui se dissout dans un solvant.
+solution:Réponse à un problème ; mélange liquide aussi.
+soustraction:Opération du signe moins.
+spectre:Arc-en-ciel décomposé ; fantôme aussi.
+sphère:Boule parfaite ; privée, je suis intime.
+spirale:Courbe enroulée comme une coquille d'escargot.
+squelette:Charpente d'os du corps.
+statistique:Science des chiffres et des sondages.
+symétrie:Miroir parfait de part et d'autre d'un axe.
+synapse:Jonction entre deux neurones.
+système:Solaire ou nerveux ; D quand on se débrouille.
+tangente:Droite qui frôle une courbe ; prendre la mienne, c'est s'esquiver.
+télescope:Lunette géante pour observer les étoiles.
+théorème:Énoncé démontré, comme celui de Pythagore.
+thorax:Cage de la poitrine.
+tissu:Ensemble de cellules ; étoffe aussi.
+titane:Métal léger et solide des prothèses ; géant aussi.
+trajectoire:Chemin suivi par un projectile.
+trapèze:Quadrilatère à deux côtés parallèles ; agrès de cirque aussi.
+tungstène:Métal du filament des anciennes ampoules.
+ultraviolet:Rayon invisible qui fait bronzer.
+univers:Tout ce qui existe ; mon petit… personnel.
+uranium:Combustible radioactif des centrales.
+vaccin:Je protège contre les maladies ; Pasteur m'a rendu célèbre.
+vapeur:Eau en gaz ; machine à… .
+vecteur:Flèche avec direction et longueur ; transmetteur aussi.
+veine:Vaisseau qui ramène le sang au cœur ; avoir de la…, c'est avoir de la chance.
+ventricule:Cavité inférieure du cœur.
+vertèbre:Os de la colonne.
+virus:Agent microscopique de la grippe ; informatique aussi.
+viscosité:Résistance d'un liquide à couler, comme le miel.
+vitamine:Nutriment de l'orange, C par exemple.
+vitesse:Distance par temps ; en quatrième, on va vite.
+volt:Unité de tension électrique.
+volume:Espace occupé ; tome d'un livre ; son aussi.
+watt:Unité de puissance, nom d'un ingénieur écossais.
+zéro:Point de départ ; partir de…, c'est recommencer.
+zinc:Métal des toits parisiens ; comptoir de bistrot aussi.

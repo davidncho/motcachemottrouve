@@ -1,0 +1,395 @@
+abeille:Ouvrière infatigable, je danse pour indiquer le chemin des fleurs à mes sœurs.
+agneau:On me dit doux et innocent, et l'on me sert parfois rôti à Pâques.
+agouti:Rongeur des forêts tropicales, je cache des graines que j'oublie et qui deviennent des arbres.
+aigle:Roi du ciel sur les blasons, mon regard perçant repère un lapin de très haut.
+aiglon:Surnom d'un fils d'empereur, je ne suis encore qu'un rapace au nid.
+albatros:Un poète a raillé ma démarche sur le pont, moi qui plane des jours sans battre des ailes.
+alligator:Cousin américain au museau large, je somnole dans les marais de Floride.
+alouette:Une comptine promet de me plumer la tête, moi qui chante en montant vers le ciel.
+alpaga:Plus petit que mon cousin des Andes, je donne une laine très douce.
+amphibien:Ma double vie se passe entre l'eau de mon enfance et la terre de mon âge adulte.
+anaconda:Je n'ai pas de venin, mais je serre très fort dans les eaux d'Amazonie.
+anchois:Minuscule et salé, je m'allonge sur les pizzas ou me cache dans la tapenade.
+anémone:Fleur sans jardin, mes tentacules accueillent le poisson-clown.
+anguille:Il y en a une sous la roche quand quelque chose cloche.
+ânon:Petit têtu aux longues oreilles, je deviendrai un jour baudet.
+antenne:Paire de fils sensibles sur la tête des insectes, je capte aussi la télévision.
+antilope:Gracieuse et rapide, je bondis dans la savane en échappant au guépard.
+aquarium:Prison de verre où les poissons font des tours sans fin.
+araignée:Si tu m'en as une au plafond, c'est que tu es un peu fou ; sinon je tisse ma toile.
+autour:Rapace des forêts, mon nom sonne comme une préposition qui encercle.
+autruche:Je cours vite mais ne vole pas, et l'on m'accuse de cacher ma tête dans le sable.
+axolotl:Je garde toute ma vie mes airs de têtard et je fais repousser mes pattes.
+babouin:Singe au fessier coloré, je vis en troupe bruyante sur les rochers d'Afrique.
+baleine:Ma bouche filtre la mer et mes fanons servaient autrefois aux corsets.
+barracuda:Long prédateur aux dents acérées, je file comme une flèche dans les mers chaudes.
+basset:Mes oreilles traînent presque par terre et mes pattes sont bien courtes.
+bécasse:Oiseau au long bec, mon nom sert aussi à traiter quelqu'un de sotte.
+belette:Petite carnassière agile, une fable me fait entrer dans un grenier pour en ressortir trop grosse.
+bélier:Je fonce tête baissée, et l'on m'a fait poutre pour enfoncer les portes.
+bergeronnette:Je hoche sans cesse la queue en suivant les troupeaux dans les prés.
+biche:Ma très chère, comme on dit tendrement, je suis la compagne du roi de la forêt.
+bichon:Petit chien frisé tout blanc, on me pomponne comme une peluche.
+bigorneau:Il faut une épingle pour me tirer de ma coquille en spirale à l'apéritif.
+bison:Les grandes plaines tremblaient sous mes sabots avant que les chasseurs ne passent.
+blaireau:Je creuse des terriers et je prête mes poils au rasage.
+bonobo:Proche parent de l'homme, je règle mes conflits par la tendresse plutôt que la bagarre.
+bouledogue:Mâchoire lourde et nez écrasé, je suis le chien des ponts anglais.
+bouquetin:Mes cornes recourbées dominent les falaises où je grimpe sans crainte.
+bourdon:Rond et velu, je butine en vrombissant ; à l'église, je suis aussi une grosse cloche.
+bouvreuil:Petit oiseau à la gorge rouge, je croque les bourgeons des vergers.
+brebis:Je donne le lait du roquefort et l'on dit que j'ai été égarée.
+brochet:Requin d'eau douce, j'attends les poissons à l'affût dans les herbes.
+buffle:Mes cornes massives et mon humeur imprévisible font de moi un danger des savanes.
+bufflonne:Mon lait fait la meilleure mozzarella d'Italie.
+busard:Je rase les champs en planant bas pour surprendre les mulots.
+buse:Rapace commun sur les poteaux, mon nom sert aussi à moquer un esprit lent.
+cabillaud:Frais je porte ce nom, séché et salé j'en change.
+cabri:Jeune sauteur des montagnes, je deviendrai bouc ou chèvre.
+cacatoès:Ma huppe se dresse comme un éventail quand je crie.
+cachalot:Géant à la tête carrée, j'ai inspiré la baleine blanche d'un roman.
+cafard:Insecte des cuisines sales, je donne aussi le blues à ceux qui me portent.
+caille:Petit gibier des champs, mon nom désigne aussi ce que fait le lait qui tourne.
+calamar:Coupé en anneaux puis frit, je suis délicieux à la romaine.
+calmar:Mon encre me sauve, et mon autre orthographe garde un a de plus.
+caméléon:Je change de couleur comme certains changent d'opinion.
+canard:Je fais coin-coin, et un journal satirique porte mon nom enchaîné.
+canari:Jaune et chanteur, je vivais en cage et j'alertais les mineurs du gaz.
+caneton:Le vilain de cette famille est devenu cygne.
+caniche:Chien frisé souvent tondu en pompons, on me dit très intelligent.
+capucin:Petit singe malin qui porte le nom d'un ordre de moines franciscains.
+caracal:Chat sauvage aux oreilles ornées de longues touffes noires.
+carapace:Maison que l'on porte sur le dos sans jamais déménager.
+caribou:Je migre par milliers dans le Grand Nord canadien.
+carnivore:Mon menu ne connaît ni salade ni carottes.
+carpe:Muette comme moi, dit-on, et je vis très vieille dans les étangs.
+carpeau:Petit de l'étang, je grandirai pour devenir muet comme mon parent.
+casoar:Grand oiseau coureur à casque, mes griffes font de moi le plus dangereux des oiseaux.
+castor:Ingénieur des rivières, je construis des barrages avec mes dents.
+cerf:Je brame en automne et ma couronne de bois tombe chaque hiver.
+chacal:Charognard des déserts, mon nom sert à qualifier un profiteur sans scrupule.
+chameau:Mes deux bosses ne contiennent pas d'eau, contrairement à ce qu'on croit.
+chamois:Agile en montagne, ma peau sert à faire briller les voitures.
+chardonneret:Petit oiseau masqué de rouge, friand des graines de plantes piquantes.
+chat:Le soir, tous les miens sont gris, et j'ai neuf vies.
+chaton:Petite boule de poils qui joue avec les pelotes.
+chenille:Je rampe aujourd'hui, demain je volerai en couleurs.
+cheval:Plus noble conquête de l'homme, je me ferre et je galope.
+chèvre:Monsieur Seguin m'a perdue face au loup.
+chevreau:Mon cuir fin fait les gants les plus élégants.
+chevreuil:Petit cervidé des bois, je saute souvent devant les phares.
+chien:Meilleur ami de l'homme, j'ai du flair et je remue la queue.
+chimère:Monstre mythique à plusieurs têtes, je suis aussi un rêve impossible.
+chimpanzé:Je casse des noix avec des pierres et je partage presque tout mon ADN avec toi.
+chinchilla:Ma fourrure est l'une des plus douces au monde, et je prends des bains de poussière.
+chiot:Je mordille tout et je fais des bêtises en grandissant.
+chouette:Rapace nocturne sans aigrettes, mon nom veut aussi dire que c'est sympa.
+cigale:Ayant chanté tout l'été, je me trouvai fort dépourvue.
+cigogne:On raconte que j'apporte les bébés dans un drap suspendu à mon bec.
+civette:Petit mammifère musqué, je mange des grains de café très chers.
+clapier:Petite maison grillagée pour les grandes oreilles.
+cloporte:Je me roule en boule sous les pierres humides avec mes nombreuses pattes.
+coati:Long museau mobile et queue annelée, je fouine en bande en Amérique.
+cobaye:On me prend pour sujet d'expérience, moi qu'on appelle aussi petit cochon.
+cobra:Je déploie ma coiffe devant la flûte du charmeur.
+coccinelle:Petite bête à bon Dieu, mes points ne disent pas mon âge.
+cochon:Tout est bon chez moi, du groin jusqu'à la queue en tire-bouchon.
+colibri:Je suis l'oiseau le plus petit, je vole sur place et même à reculons.
+colin:Poisson blanc des cantines, on me dit merlu ailleurs.
+colombe:Blanche avec un rameau d'olivier, je symbolise la paix.
+condor:Géant des Andes, mon envergure est l'une des plus grandes du ciel.
+coque:Petit coquillage des plages, mon nom accompagne aussi l'œuf.
+corail:Je ressemble à une pierre rouge mais je suis une colonie vivante.
+corbeau:Un renard me flatta pour me faire lâcher mon fromage.
+corneille:Oiseau noir des champs ; bayer à mon pluriel, c'est rêvasser bouche ouverte.
+cormoran:Plongeur noir des côtes, on m'utilise en Asie pour pêcher.
+coucou:Je ponds dans le nid des autres, et une pendule m'imite à chaque heure.
+couleuvre:On l'avale quand on accepte une humiliation ; je suis un serpent inoffensif.
+crabe:Je marche de côté et je pince avec mes pinces.
+crapaud:Couvert de pustules, j'attends un baiser de princesse.
+crevette:Rose une fois cuite, je suis petite et je fais rire quand on est maigre.
+crinière:Longue chevelure du lion ou du cheval.
+criquet:Je saute dans l'herbe sèche et mes nuées dévastent les récoltes.
+crocodile:Mes larmes ont mauvaise réputation et mon sourire plein de dents ne rassure personne au bord du fleuve.
+crotale:Ma queue fait un bruit de crécelle pour t'avertir avant de mordre.
+crustacé:Famille à carapace dont font partie homards, crabes et crevettes.
+cygne:On chante une dernière fois avant de mourir, dit-on ; vilain petit au départ, majestueux ensuite.
+dalmatien:Ils étaient cent un, tout blancs et tachés de noir.
+dauphin:Je souris en sautant au-dessus des vagues ; j'étais aussi l'héritier du roi.
+daurade:Poisson à front doré, je suis délicieuse grillée.
+défense:Longue dent d'ivoire de l'éléphant ; on me sort aussi pour protéger.
+dinde:On me farcit à Noël, et mon nom sert à traiter une femme de sotte.
+dindon:Celui qu'on trompe en est le… de la farce.
+dingo:Chien sauvage d'Australie, mon nom veut aussi dire un peu fou.
+dinosaure:Je régnais sur la Terre bien avant les hommes, jusqu'à la chute d'une météorite.
+dorade:Avec ou sans u, je suis le même poisson aux reflets dorés.
+doryphore:Rayé de jaune et noir, je dévore les feuilles de pommes de terre.
+dromadaire:Une seule bosse me suffit pour traverser le désert.
+écaille:Petite plaque du poisson ou de la tortue, j'habille aussi les lunettes.
+écrevisse:Je recule dans les ruisseaux et je deviens rouge à la cuisson.
+écureuil:Je cache mes noisettes pour l'hiver et je saute d'arbre en arbre.
+écurie:Maison des chevaux ; on la compare au désordre d'Augias.
+eider:Canard des mers froides, mon duvet garnissait les couettes.
+éléphant:J'ai la mémoire la plus célèbre du monde et je me sers de mon nez pour boire.
+émeu:Grand oiseau australien qui ne vole pas mais court très vite.
+épagneul:Chien de chasse aux oreilles tombantes et soyeuses.
+épervier:Petit rapace des haies, mon nom désigne aussi un filet de pêche.
+éponge:Je suis un animal même si l'on m'utilise pour laver la vaisselle.
+escargot:Je porte ma maison sur le dos et je sors quand il pleut.
+espadon:Mon nez est une épée qui fend l'océan.
+essaim:Nuage bourdonnant qui suit sa reine.
+esturgeon:Mes œufs valent de l'or sous le nom de caviar.
+étable:Abri des vaches où naquit, dit-on, un enfant célèbre.
+étalon:Cheval reproducteur, je sers aussi de référence pour les mesures.
+étoile:De mer, j'ai cinq bras ; du ciel, je brille la nuit.
+étourneau:Mes nuées dansent au crépuscule ; mon nom désigne aussi un écervelé.
+faisan:Gibier au plumage chatoyant, meilleur quand il a un peu attendu au cellier.
+faon:Bébé tacheté de la biche, je reste caché dans les hautes herbes.
+faucon:Je pique à plus de trois cents à l'heure et l'on m'utilise pour chasser.
+fauvette:Petite chanteuse discrète des buissons ; une espèce porte une tête noire.
+félin:Famille souple et griffue, des chats aux tigres.
+fennec:Petit renard du désert aux oreilles immenses.
+flamant:Je dors sur une patte et je suis rose grâce aux crevettes que je mange.
+fouine:Je fouille partout la nuit, et l'on traite ainsi les curieux.
+fourmi:Peu prêteuse, j'ai refusé mon grain à la chanteuse affamée.
+fourmilier:Ma longue langue gluante explore les termitières.
+fourrure:Manteau naturel des bêtes, longtemps luxe des élégantes.
+frelon:Guêpe géante, je suis la terreur des ruches.
+furet:Je cours partout dans une comptine et je chasse les lapins dans leurs terriers.
+gardon:Frais comme moi, dit-on de quelqu'un en pleine forme.
+gazelle:Élégante coureuse de la savane, mon nom qualifie aussi une jeune fille gracieuse.
+geai:Oiseau aux plumes bleues, je me pare de celles du paon dans une fable.
+gecko:Je marche au plafond grâce aux poils de mes doigts.
+gerbille:Petit rongeur des déserts, je vis souvent dans une cage d'enfant.
+gerboise:Je saute comme un mini kangourou dans le sable.
+gibbon:Singe sans queue, je me balance de branche en branche avec mes longs bras.
+girafe:Mon cou est si long que mon cœur doit pomper très fort.
+gnou:Je migre par millions et je traverse les rivières pleines de crocodiles.
+goéland:Grand oiseau des ports, je vole les frites des touristes.
+gorille:Le plus grand des singes, je me frappe la poitrine ; je suis aussi garde du corps.
+goujon:Petit poisson de rivière, on me pêche à la ligne et on me frit.
+grenouille:Je saute dans la mare et l'on mange mes cuisses ; de bénitier, je suis dévote.
+griffe:Ongle pointu des félins ; je signe aussi une marque de mode.
+grillon:Je chante la nuit en frottant mes ailes ; Pinocchio avait le sien comme conscience.
+grive:Faute de moi, on mange des merles.
+grizzli:Ours brun d'Amérique, j'attrape les saumons qui remontent les chutes.
+grizzly:Avec un y anglais, je suis le même ours brun redoutable.
+guépard:Champion de vitesse sur terre, je sprinte mais m'épuise vite.
+guêpe:Rayée et piquante, je viens gâcher tes pique-niques ; ma taille est fine.
+guppy:Petit poisson coloré des aquariums, je me reproduis très facilement.
+hamster:Je stocke des graines dans mes joues et je tourne dans ma roue.
+hanneton:Pas piqué des… se dit d'une chose réussie ; je suis un gros coléoptère du printemps.
+hareng:Fumé ou saur, je suis aussi rouge quand je sers de fausse piste.
+harfang:Grande chouette blanche des neiges, j'ai été le courrier d'un jeune sorcier.
+herbivore:Ma vie est un long repas de verdure.
+hérisson:Je me roule en boule piquante et j'aime les limaces.
+hermine:Blanche l'hiver avec le bout de la queue noir, j'ornais les manteaux royaux.
+héron:Perché sur mes longues pattes, je reste immobile au bord de l'eau ; une fable me dit difficile.
+hibou:Mes aigrettes me distinguent de ma cousine nocturne.
+hippocampe:C'est le mâle qui porte les petits dans sa poche ; je suis aussi une zone du cerveau.
+hippopotame:Cheval de rivière d'après mon nom grec, je suis l'un des animaux les plus dangereux d'Afrique.
+hirondelle:Une seule ne fait pas le printemps.
+homard:Je deviens rouge quand on me plonge dans l'eau bouillante, et je suis plus cher que la langouste.
+huître:Fermée comme moi, dit-on ; parfois je cache une perle.
+hulotte:Ma chanson nocturne fait hou-hou dans les bois.
+husky:Chien de traîneau aux yeux souvent bleus.
+hyène:On dit que je ris, et je finis les restes des lions.
+ibis:Oiseau sacré des Égyptiens, au bec courbé.
+iguane:Gros lézard vert avec une crête sur le dos.
+impala:Antilope sauteuse aux cornes en lyre, j'ai aussi donné mon nom à une voiture.
+insecte:Six pattes, trois parties : voici ma carte d'identité.
+jaguar:Le plus grand félin d'Amérique, je partage mon nom avec une voiture de luxe.
+jument:Femelle d'une noble monture, je mets au monde poulains et pouliches.
+kangourou:Je saute sur mes pattes arrière et je porte mon bébé dans ma poche.
+kiwi:Oiseau sans ailes visibles de Nouvelle-Zélande, je partage mon nom avec un fruit.
+koala:Je dors presque tout le temps, accroché à mon eucalyptus.
+labrador:Chien de famille ou guide d'aveugle, je porte le nom d'une terre canadienne.
+lama:Je crache quand je suis énervé ; mon homonyme est un moine tibétain.
+lamantin:Vache des mers, les marins m'ont pris pour une sirène.
+langouste:Sans pinces, contrairement à mon cousin, je suis un crustacé de luxe.
+lapereau:Jeune aux grandes oreilles, je naîtrai dans une portée nombreuse.
+lapin:On le pose quand on ne vient pas au rendez-vous.
+lémurien:Primate de Madagascar aux grands yeux, je danse dans les dessins animés.
+lévrier:Chien de course très mince et très rapide.
+lézard:Je fais le… au soleil, et ma queue repousse si on l'arrache.
+libellule:Mes quatre ailes transparentes vrombissent au-dessus des étangs.
+lièvre:J'ai perdu la course contre une tortue par excès de confiance.
+limace:Escargot sans maison, je dévore les salades du potager.
+limande:Poisson plat, on dit aussi que je suis plate comme…
+linotte:Une tête de… oublie tout ; je suis un petit oiseau chanteur.
+lion:Roi des animaux, je porte une crinière et je rugis.
+lionceau:Jeune roi de la savane, je n'ai pas encore de crinière.
+lombric:Je laboure la terre sans tracteur et je sers d'appât au pêcheur.
+loriot:Mon jaune éclatant se cache dans les feuillages et je siffle mélodieusement.
+lotte:Ma tête est si laide qu'on la coupe avant de me vendre ; on m'appelle aussi baudroie.
+loup:L'homme est un… pour l'homme ; je hurle à la lune.
+loutre:Je joue dans les rivières et je dors en flottant sur le dos.
+louveteau:Jeune hurleur, je deviens aussi un petit scout.
+lycaon:Chien sauvage tacheté d'Afrique, je chasse en meute très organisée.
+lynx:On dit que j'ai des yeux perçants ; mes oreilles portent des pinceaux.
+macaque:Singe que l'on voit se baigner dans les sources chaudes au Japon.
+macareux:Oiseau marin au bec multicolore, je ressemble à un petit clown des falaises.
+mammifère:Ma famille allaite ses petits, de la souris à la baleine.
+mammouth:Éléphant laineux de l'ère glaciaire, retrouvé congelé en Sibérie.
+manchot:Je ne vole pas, je marche en me dandinant sur la banquise du Sud.
+mandrill:Singe au visage bleu et rouge, je semble porter un masque.
+mangouste:Je n'ai pas peur des cobras et je les combats.
+mante:Religieuse, je dévore parfois mon partenaire.
+maquereau:Poisson rayé de bleu, je me marine au vin blanc.
+marabout:Oiseau chauve des charognes, mon nom désigne aussi un sorcier.
+marcassin:Rayé comme un pyjama, je suis le petit de la laie.
+marmotte:Je dors tout l'hiver et je siffle pour prévenir du danger.
+marsouin:Petit cousin du dauphin ; c'est aussi le surnom de soldats de marine.
+marsupial:Je porte mes petits dans une poche, comme le kangourou.
+martinet:Je vis presque toujours en vol ; mon nom désigne aussi un petit fouet.
+martre:Petit carnivore des forêts à la fourrure précieuse.
+méduse:Transparente et urticante ; une gorgone porte mon nom.
+merlan:Poisson blanc ; on fait des yeux de… frit quand on reste ébahi.
+merle:Oiseau noir au bec jaune ; un… blanc est une chose introuvable.
+mésange:Petite boule bleue et jaune qui vient aux mangeoires l'hiver.
+meute:Groupe de chiens ou de loups qui chassent ensemble.
+milan:Rapace à queue fourchue ; je partage mon nom avec une ville italienne.
+moineau:Petit piaf des villes, je picore les miettes des terrasses.
+mollusque:Corps mou, souvent abrité dans une coquille.
+morse:Moustachu des glaces, je partage mon nom avec un code de points et de traits.
+morue:Séchée et salée, je deviens la base de nombreux plats portugais.
+mouche:Je tombe comme moi, dit-on, et je fais le coche dans une fable.
+mouette:Oiseau des ports, je suis plus petite que le goéland.
+moufette:Mon odeur est mon arme : je m'appelle aussi sconse.
+mouflon:Mouton sauvage aux cornes enroulées des montagnes.
+moule:Je m'accroche aux rochers et je me sers avec des frites.
+moustique:Je bourdonne à ton oreille la nuit et je te pique.
+mouton:Je saute les barrières pour t'aider à t'endormir.
+mulet:Têtu comme moi, dit-on ; je suis le fils d'un âne et d'une jument.
+mulot:Petit rongeur des champs aux grandes oreilles.
+murène:Long poisson serpentiforme aux dents acérées, caché dans les rochers.
+musaraigne:Je ressemble à une souris au long nez, mais je mange des insectes.
+museau:Partie avant de la tête des animaux, où se trouvent le nez et la bouche.
+mustang:Cheval sauvage de l'Ouest américain, j'ai aussi donné mon nom à une voiture.
+mygale:Grosse araignée velue des tropiques qui fait peur à beaucoup.
+nageoire:Je permets au poisson d'avancer et de se diriger.
+narval:Licorne des mers, ma dent spiralée sort de ma bouche.
+nasique:Singe de Bornéo au nez démesuré.
+ocelot:Petit félin tacheté d'Amérique, ma fourrure a failli me perdre.
+oiseau:J'ai des plumes, un bec, et je chante sur la branche.
+oison:Petit de l'oie, encore couvert de duvet.
+okapi:Cousin de la girafe aux pattes rayées comme un zèbre.
+orignal:Nom québécois de l'élan, je porte des bois en pelle.
+ornithorynque:Bec de canard, queue de castor, je ponds des œufs mais j'allaite.
+orque:Baleine tueuse en noir et blanc, je chasse en groupe.
+orvet:Je ressemble à un serpent mais je suis un lézard sans pattes.
+oryx:Antilope du désert aux longues cornes droites.
+otarie:Je fais des numéros de cirque avec un ballon sur le nez.
+ours:Je dors tout l'hiver et j'adore le miel.
+oursin:Boule de piquants des rochers, je me déguste à la cuillère.
+pagure:Je loge dans une coquille d'occasion : on m'appelle aussi bernard-l'ermite.
+palombe:Pigeon ramier, on me chasse au filet dans le Sud-Ouest.
+palourde:Coquillage que l'on mange en spaghetti alle vongole.
+panda:Noir et blanc, je mange du bambou toute la journée.
+pangolin:Couvert d'écailles, je suis l'un des animaux les plus braconnés.
+panthère:Noire, je reste tachetée sous ma robe sombre.
+paon:Je fais la roue pour séduire ; on dit fier comme moi.
+papillon:Je volette de fleur en fleur après avoir été chenille.
+paresseux:Je passe ma vie la tête en bas dans les arbres, très lentement.
+pécari:Cochon sauvage d'Amérique au collier clair.
+pélican:Ma poche sous le bec peut contenir plus que mon estomac.
+perche:Poisson rayé des lacs ; je sers aussi de longue tige.
+perdrix:Oiseau des champs que l'on chasse ; on me sert parfois aux choux.
+perroquet:Je répète ce qu'on me dit sans comprendre.
+perruche:Petite cousine bavarde, souvent en couple dans une cage.
+phacochère:Sanglier africain aux défenses recourbées et aux verrues.
+phoque:Tête ronde et grands yeux, je dors sur la banquise.
+pieuvre:Huit bras, trois cœurs et de l'encre pour m'échapper.
+pigeon:Je roucoule sur les places ; je suis aussi la victime d'une arnaque.
+pingouin:Je vole, contrairement à mon cousin du Sud, et je vis dans l'Atlantique Nord.
+pinson:Gai comme moi, dit-on de quelqu'un de joyeux.
+pintade:Volaille à la robe grise semée de points blancs.
+pipistrelle:Petite chauve-souris qui chasse les insectes au crépuscule.
+piranha:Poisson aux dents redoutables des rivières amazoniennes.
+plancton:Petites vies flottantes qui nourrissent même les baleines.
+plume:On me prend pour écrire et je tiens chaud aux oiseaux.
+poisson:Le premier avril, on me colle dans le dos.
+poney:Petit cheval sur lequel les enfants apprennent à monter.
+poulailler:Le renard y entre la nuit ; au théâtre, c'est le paradis.
+poulain:Jeune cheval, je suis aussi le protégé d'un mentor.
+poule:Quand j'aurai des dents… je pondrai toujours des œufs.
+pouliche:Jeune femelle du haras qui n'a pas encore eu de petit.
+poulpe:Huit bras et beaucoup d'intelligence sous la mer.
+poussin:Petite boule jaune qui sort de l'œuf.
+puce:Je saute très haut et je me loge dans les chiens ; je suis aussi un composant électronique.
+puceron:Minuscule ravageur des rosiers, je suis élevé par les fourmis.
+puma:Grand félin des Amériques, je suis aussi appelé couguar.
+python:Gros serpent constricteur ; je partage mon nom avec un langage de programmation.
+ragondin:Rongeur aquatique qui creuse les berges des rivières.
+raie:Poisson plat en forme de losange ; je sépare aussi les cheveux.
+rainette:Petite grenouille verte qui grimpe aux arbres.
+rapace:Oiseau aux serres puissantes et au bec crochu.
+raton:Laveur, je trempe ma nourriture dans l'eau.
+renard:Rusé, j'ai volé le fromage d'un corbeau.
+renne:Je tire le traîneau du père Noël.
+reptile:Je rampe et je suis à sang froid.
+requin:Mon aileron dans l'eau fait fuir les baigneurs ; je suis aussi un homme d'affaires impitoyable.
+rhinocéros:Ma corne sur le nez fait de moi une cible des braconniers.
+roitelet:Le plus petit oiseau d'Europe, je porte une couronne jaune.
+rongeur:Mes dents ne s'arrêtent jamais de pousser.
+rossignol:Je chante la nuit ; je suis aussi un outil de cambrioleur.
+rouget:Petit poisson écarlate de Méditerranée, délicieux grillé.
+ruche:Maison des abeilles, ruisselante de miel.
+sabot:Chaussure de bois ou ongle de cheval.
+salamandre:Noire tachetée de jaune, la légende me dit résistante au feu.
+sanglier:Je fouille les sous-bois avec mon groin et mes défenses.
+sangsue:Je m'accroche à la peau et je bois le sang.
+sansonnet:Autre nom de l'étourneau, je me moque de toi.
+sardine:On nous serre en boîte comme dans le métro.
+saumon:Je remonte les rivières à contre-courant pour pondre.
+sauterelle:Grande bondissante verte aux longues antennes, cousine du criquet.
+scarabée:Sacré chez les Égyptiens, je roule des boules.
+scorpion:Ma queue porte un aiguillon venimeux ; je suis aussi un signe du zodiaque.
+seiche:Je projette de l'encre et mon os sert aux oiseaux en cage.
+serin:Petit oiseau jaune ; mon nom désigne aussi un niais.
+serpent:Je n'ai pas de pattes et j'ai tenté Ève avec une pomme.
+serval:Félin africain aux longues pattes et grandes oreilles.
+silure:Énorme poisson-chat des fleuves européens.
+singe:Je fais des grimaces et j'imite tout le monde.
+sole:Poisson plat que l'on prépare meunière.
+souris:Je trotte sous le meuble et je fais peur aux éléphants.
+suricate:Je fais le guet debout sur mes pattes arrière.
+tamanoir:Grand mangeur de fourmis à la queue en panache.
+tanche:Poisson verdâtre et visqueux des étangs.
+tanière:Repaire où se cache la bête sauvage.
+taon:Grosse mouche qui pique les chevaux.
+tapir:Mon nez forme une petite trompe et je vis dans les forêts tropicales.
+tarsier:Petit primate aux yeux énormes, je peux tourner la tête presque à l'envers.
+tatou:Ma carapace articulée me permet de me rouler en boule.
+taupe:Je creuse des galeries et je suis presque aveugle ; je suis aussi une espionne.
+taureau:Je fonce sur la cape rouge de l'arène.
+teckel:Chien saucisse aux pattes très courtes.
+termite:Je dévore le bois des maisons et bâtis des cathédrales de terre.
+terrier:Trou où vit le lapin ; je suis aussi une race de chien.
+thon:Gros poisson des mers, souvent en boîte.
+tigre:Grand félin rayé de noir et d'orange.
+tortue:Lente mais tenace, j'ai gagné la course contre le lièvre.
+toucan:Mon bec énorme et coloré est ma signature.
+tourteau:Gros crabe aux pinces noires des côtes bretonnes.
+tourterelle:Je roucoule et je symbolise les amoureux.
+toutou:Petit nom affectueux du meilleur ami de l'homme.
+trompe:Long nez de l'éléphant ; je sers aussi d'instrument de chasse.
+troupeau:Groupe de bêtes que guide le berger.
+truie:Femelle du porc, mère de nombreux porcelets.
+truite:Poisson tacheté des rivières ; Schubert m'a consacré un quintette.
+turbot:Grand poisson plat très prisé des gourmets.
+vache:Je regarde passer les trains et je donne du lait.
+varan:Gros lézard ; le plus grand d'entre nous vit sur l'île de Komodo.
+vautour:Je tourne au-dessus des charognes ; on m'appelle aussi un profiteur.
+veau:Jeune bovin ; c'est aussi le nom de celui qui est d'or.
+vipère:Serpent venimeux à tête triangulaire ; ma langue est mauvaise.
+vison:Ma fourrure a fait des manteaux très chers.
+volière:Grande cage où les oiseaux peuvent voler.
+wapiti:Grand cerf d'Amérique du Nord.
+wombat:Marsupial australien trapu qui fait des crottes cubiques.
+yack:Bœuf poilu de l'Himalaya.
+zèbre:Je suis rayé noir et blanc ; on dit drôle de… pour un drôle de type.
+zébu:Bœuf à bosse sur les épaules.
+zorille:Petit carnivore africain rayé qui sent mauvais comme la moufette.
+pivert:Je tambourine sur les troncs avec mon bec pour trouver des larves.
+rascasse:Poisson rouge et épineux, indispensable à la bouillabaisse.
